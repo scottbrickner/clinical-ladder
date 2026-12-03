@@ -1,0 +1,1685 @@
+{
+"config": {
+"requestFormUrl": "https://scottbrickner.github.io/clinical-ladder/inservice-request/",
+"updated": "2026-12-03",
+"contact": "Scott Brickner, MSN, RN, CCRN · NPD Critical Care · scott.brickner2@med.usc.edu"
+},
+"topics": [
+{
+"id": "A1",
+"series": "main",
+"status": "hold",
+"title": "LVAD patient unresponsive: compress or not?",
+"hook": "NO PULSE? CHECK PERFUSION, THEN **PUSH**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "AHA 2025 gives Class 1 to chest compressions for an unresponsive LVAD patient with impaired perfusion; device checks happen at the same time, not first.",
+"ask": "LVAD patient slumped, gray, mottled. No controller alarm, no pulse, no Doppler MAP. Your move?",
+"sources": [
+"Cao et al. Part 10: Special Circumstances of Resuscitation, 2025 AHA Guidelines. Circulation 2025. PMID 41122889"
+],
+"claimed": null
+},
+{
+"id": "A2",
+"series": "main",
+"status": "hold",
+"title": "DanGer Shock: Impella in STEMI cardiogenic shock",
+"hook": "IT SAVES LIVES. WATCH THE **LEG**.",
+"units": [
+"4 South",
+"FP ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence",
+"New device or tech"
+],
+"why": "First RCT showing a mortality benefit from a microaxial flow pump; the 2025 ACC/AHA ACS guideline calls it reasonable in selected patients and flags the complications.",
+"ask": "Day 2 Impella CP. Left foot cooler, weaker Doppler, pink-tinged urine. Your move?",
+"sources": [
+"Møller JE et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. NEJM 2024. PMID 38587239"
+],
+"claimed": null
+},
+{
+"id": "A3",
+"series": "main",
+"status": "hold",
+"title": "Impella bicarbonate (heparin-free) purge",
+"hook": "NO HEPARIN? THE PURGE STILL **FLOWS**.",
+"units": [
+"4 South",
+"FP ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "FDA approved bicarbonate purge in 2022; 2024–2026 studies show outcomes similar to heparin purge.",
+"ask": "HIT-positive Impella 5.5 switched to bicarb purge yesterday. Purge pressure has climbed on each of the last 3 checks. Your move?",
+"sources": [
+"Sigala et al. Bicarbonate-based purge solution via Impella. Am J Health Syst Pharm 2024. PMID 37952169"
+],
+"claimed": null
+},
+{
+"id": "A4",
+"series": "main",
+"status": "hold",
+"title": "Peripheral VA-ECMO: differential hypoxia and hyperoxia",
+"hook": "TRUST THE **RIGHT** HAND.",
+"units": [
+"4 South",
+"FP ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "A 2024 review set a pragmatic oxygen strategy for peripheral VA-ECMO and linked hyperoxia to death.",
+"ask": "Femoral VA-ECMO day 3, LV waking. Toe SpO2 100%, right hand 84%. Your move?",
+"sources": [
+"Premraj L et al. Oxygenation During Venoarterial ECMO. Crit Care Med 2024. PMID 38059745"
+],
+"claimed": null
+},
+{
+"id": "A5",
+"series": "main",
+"status": "live",
+"title": "TIGHT-K: do we need potassium ≥4.5 after CABG?",
+"hook": "CHASING 4.5? TIGHT-K SAYS **MAYBE NOT**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "A 2024 JAMA trial of 1,690 CABG patients found replacing K only below 3.6 was noninferior to keeping K ≥4.5 for post-op AF, at lower cost.",
+"ask": "POD 1 CABG, K 4.1, protocol says 20 mEq IV to reach 4.5. Only access is a PIV. Your move?",
+"sources": [
+"O'Brien B et al. The TIGHT K Randomized Clinical Trial. JAMA 2024. PMID 39215972"
+],
+"claimed": null
+},
+{
+"id": "A6",
+"series": "main",
+"status": "live",
+"title": "FARES-II: PCC vs plasma for post-bypass bleeding",
+"hook": "SMALLER VOLUME, **FASTER** FACTORS.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "A 2025 JAMA trial found 4-factor PCC beat frozen plasma for coagulopathic bleeding after bypass, with fewer transfusions and less AKI.",
+"ask": "Fresh post-pump, 250 mL/h, coagulopathic labs. Surgeon is choosing 4 FFP vs PCC. Your move?",
+"sources": [
+"Karkouti K et al. FARES-II. JAMA 2025. PMID 40156829",
+"Casselman et al. 2024 EACTS/EACTAIC/EBCP Patient Blood Management Guidelines. Eur J Cardiothorac Surg 2025. PMID 39385500"
+],
+"claimed": null
+},
+{
+"id": "A7",
+"series": "main",
+"status": "live",
+"title": "Post-op bleeding: the clock to re-exploration",
+"hook": "BLEEDING POST-OP? THE **CLOCK** IS TICKING.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "The 2025 ERAS Cardiac/SABM consensus made time to re-exploration a quality metric; the 2024 EACTS guideline backs viscoelastic testing.",
+"ask": "Chest tube output 180 → 220 → 260 mL/h. Surgeon said \"call if over 200.\" Your move?",
+"sources": [
+"Shou BL et al. Early Reexploration for Bleeding. Ann Thorac Surg 2023. PMID 35952856",
+"Salenger R et al. ERAS Cardiac/SABM Consensus Statement. Ann Thorac Surg 2025. PMID 39222899"
+],
+"claimed": null
+},
+{
+"id": "A8",
+"series": "main",
+"status": "live",
+"title": "Post-TAVR: heart block that shows up late",
+"hook": "THE BLOCK CAN SHOW UP **LATE**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"New device or tech"
+],
+"why": "TAVR volumes are rising and next-day discharge is growing; 2025–2026 studies focus on high-grade AV block that appears 24 hours to 30 days later.",
+"ask": "POD 1 TAVR, discharge at noon. The 06:00 ECG shows a new LBBB and a PR 40 ms longer than yesterday. Your move?",
+"sources": [
+"Waks JW et al. Conduction After TAVR. JAMA Cardiol 2026. PMID 41370050",
+"Bendandi F et al. D-PACE score. EuroIntervention 2025. PMID 39570035",
+"Généreux P et al. EARLY TAVR. NEJM 2025. PMID 39466903"
+],
+"claimed": null
+},
+{
+"id": "A9",
+"series": "main",
+"status": "live",
+"title": "Epicardial pacing wire removal: the rare bleed",
+"hook": "PULL THE WIRE, **WATCH** THE PRESSURE.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "A systematic review of 18,453 patients quantified removal complications; serious bleeds clustered in patients on antiplatelets plus anticoagulation.",
+"ask": "Wires pulled 20 minutes ago, enoxaparin 2 hours earlier. HR 118, BP 84/50, restless. Your move?",
+"sources": [
+"Mubarak et al. Complications of Epicardial Pacing Wire Removal: A Systematic Review. Cureus 2023. PMID 38033447",
+"Cote CL et al. Tamponade after pacing wire removal. J Card Surg 2020. PMID 32302035"
+],
+"claimed": null
+},
+{
+"id": "A10",
+"series": "main",
+"status": "live",
+"title": "Late tamponade after cardiac surgery",
+"hook": "LOW OUTPUT, QUIET TUBES? THINK **TAMPONADE**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "Delayed tamponade (after 48 hours) lacks the classic signs, and patients now leave the ICU faster.",
+"ask": "POD 4 on heparin for a new valve. HR creeping up, urine output halved, \"feels off.\" Your move?",
+"sources": [
+"Leiva EH et al. Delayed cardiac tamponade after cardiac surgery. Ann Card Anaesth 2018. PMID 29652277"
+],
+"claimed": null
+},
+{
+"id": "A11",
+"series": "main",
+"status": "live",
+"title": "Acute aortic dissection: rate first, then pressure",
+"hook": "RATE FIRST, **THEN** PRESSURE.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "ACC/AHA and ESC set explicit targets. Myth-buster: the heart-rate target is 60–80, not \"under 60.\"",
+"ask": "Type A awaiting the OR: 178/96, HR 104. Nicardipine and esmolol ordered; nicardipine arrives first. Your move?",
+"sources": [
+"Isselbacher EM et al. 2022 ACC/AHA Guideline for Aortic Disease. Circulation 2022. PMID 36322642",
+"Mazzolai L et al. 2024 ESC Guidelines, Peripheral Arterial and Aortic Diseases. Eur Heart J 2024. PMID 39210722"
+],
+"claimed": null
+},
+{
+"id": "A12",
+"series": "main",
+"status": "live",
+"title": "Sternal precautions: Keep Your Move in the Tube",
+"hook": "KEEP YOUR MOVE IN THE **TUBE**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "A 2024 scoping review found restrictive sternal precautions rest on expert opinion; less-restrictive approaches are spreading.",
+"ask": "82-year-old post-sternotomy won't get up: \"I'm not allowed to use my arms.\" PT is off today. Your move?",
+"sources": [
+"Wiens et al. Post-sternotomy movement strategies: a scoping review. Eur J Cardiovasc Nurs 2024. PMID 38167748",
+"Katijjahbe MA et al. SMART Trial. J Physiother 2018. PMID 29602750"
+],
+"claimed": null
+},
+{
+"id": "A13",
+"series": "main",
+"status": "hold",
+"title": "DCD heart transplant arrives in the CTICU",
+"hook": "THIS HEART **STOPPED** BEFORE IT CAME.",
+"units": [
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "DCD heart transplant volume is rising; 2024–2026 studies compare procurement methods for early graft dysfunction.",
+"ask": "6 hours post-DCD transplant: epi doubled, CI 1.8, CVP 18. Your move?",
+"sources": [
+"Louca JO et al. Outcomes After DCD Cardiac Transplantation. JACC Heart Fail 2025. PMID 40293864"
+],
+"claimed": null
+},
+{
+"id": "B1",
+"series": "main",
+"status": "live",
+"title": "NIV preoxygenation before intubation (PREOXI)",
+"hook": "BIPAP BEFORE THE TUBE. HALVE THE **DROP**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "PREOXI (NEJM 2024): noninvasive ventilation for preoxygenation roughly halved hypoxemia during emergency intubation compared with a face mask.",
+"ask": "Septic patient, SpO2 88% on a non-rebreather. \"Intubating in 5 minutes.\" RT is across the unit. Your move?",
+"sources": [
+"Gibbs KW et al. NIV for Preoxygenation during Emergency Intubation. NEJM 2024. PMID 38869091",
+"Prekker ME et al. Video vs Direct Laryngoscopy (DEVICE). NEJM 2023. PMID 37326325"
+],
+"claimed": null
+},
+{
+"id": "B2",
+"series": "main",
+"status": "live",
+"title": "Ketamine vs etomidate for intubation (RSI trial)",
+"hook": "KETAMINE OR ETOMIDATE? SURVIVAL **TIED**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "The RSI trial (NEJM 2026; 2,365 patients) found no mortality difference, but more cardiovascular collapse with ketamine.",
+"ask": "Hypotensive, MAP 62. The provider is drawing up ketamine. Your move?",
+"sources": [
+"Casey JD et al. Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults. NEJM 2026. PMID 41369227"
+],
+"claimed": null
+},
+{
+"id": "B3",
+"series": "main",
+"status": "live",
+"title": "Conservative oxygen targets (UK-ROX, LOGICAL)",
+"hook": "LESS OXYGEN. SAME **SURVIVAL**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "UK-ROX (JAMA 2025; 16,500 ventilated patients): targeting SpO2 around 90% cut oxygen exposure without changing mortality.",
+"ask": "Ventilated on FiO2 0.6 with SpO2 100% for six hours. Your move?",
+"sources": [
+"Martin DS et al. UK-ROX. JAMA 2025. PMID 40501321",
+"Hodgson CL et al. LOGICAL: Conservative Oxygen after Cardiac Arrest. NEJM 2026. PMID 42267831"
+],
+"claimed": null
+},
+{
+"id": "B4",
+"series": "main",
+"status": "live",
+"title": "Capillary refill time as a perfusion vital sign",
+"hook": "TEN SECONDS. ONE **FINGERTIP**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "ANDROMEDA-SHOCK-2 (JAMA 2025): CRT-guided resuscitation beat usual care. Surviving Sepsis 2026 endorses it, and it's fully nurse-measured.",
+"ask": "MAP 67 on norepi, lactate falling, but the fingertip takes 5 seconds to pink up. Your move?",
+"sources": [
+"Hernandez G et al. ANDROMEDA-SHOCK-2. JAMA 2025. PMID 41159835",
+"Prescott H et al. Surviving Sepsis Campaign Guidelines 2026. Crit Care Med 2026. PMID 41869847"
+],
+"claimed": null
+},
+{
+"id": "B5",
+"series": "main",
+"status": "live",
+"title": "Peripheral vasopressors: start early, watch the site",
+"hook": "PERIPHERAL PRESSORS NEED **HOURLY** EYES.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "Surviving Sepsis 2026 suggests starting pressors peripherally rather than waiting for central access; recent studies quantify extravasation.",
+"ask": "Hour 20 of peripheral norepi in the forearm. The site is cool and blanched. Your move?",
+"sources": [
+"Wu et al. Vasopressors through peripheral IVs: meta-analysis. Cardiovasc Diagn Ther 2025. PMID 40948710",
+"Yerke JR et al. Peripheral norepinephrine: prospective study. Chest 2024. PMID 37611862"
+],
+"claimed": null
+},
+{
+"id": "B6",
+"series": "main",
+"status": "live",
+"title": "Sepsis 2026: antibiotic timing tiers",
+"hook": "SEPSIS 2026: THE **HOUR** STILL COUNTS.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "Surviving Sepsis 2026 tiers antibiotic timing: within 1 hour for shock or probable sepsis, within 3 hours for possible sepsis without shock.",
+"ask": "\"Possible sepsis,\" BP 98/60, lactate pending, antibiotic 45 minutes out. Your move?",
+"sources": [
+"Prescott H et al. Surviving Sepsis Campaign Guidelines 2026. Crit Care Med 2026. PMID 41869847"
+],
+"claimed": null
+},
+{
+"id": "B7",
+"series": "main",
+"status": "live",
+"title": "PADIS 2025: enhanced mobilization",
+"hook": "MOVE MORE. MOVE **EARLIER**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "The 2025 PADIS focused update suggests enhanced mobilization (earlier, twice daily, longer, protocolized) over usual care.",
+"ask": "Vented day 3, RASS −1, norepi 0.03, PT not until tomorrow. Your move?",
+"sources": [
+"Lewis K et al. Focused Update to the PADIS Guidelines. Crit Care Med 2025. PMID 39982143"
+],
+"claimed": null
+},
+{
+"id": "B8",
+"series": "main",
+"status": "live",
+"title": "Post-arrest temperature control: prevent fever",
+"hook": "COMATOSE AFTER ROSC? **NO** FEVER.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "AHA 2025 and ERC-ESICM 2025 moved from mandatory 33°C to temperature control and fever prevention.",
+"ask": "Post-arrest hour 30. The cooling pad came off for CT; two hours later the temp is 38.1. Your move?",
+"sources": [
+"Hirsch KG et al. Part 11: Post-Cardiac Arrest Care, 2025 AHA Guidelines. Circulation 2025. PMID 41122894",
+"Nolan JP et al. ERC-ESICM Post-Resuscitation Care 2025. Intensive Care Med 2025. PMID 41123621"
+],
+"claimed": null
+},
+{
+"id": "B9",
+"series": "main",
+"status": "live",
+"title": "After thrombectomy: don't drop BP too low",
+"hook": "AFTER THROMBECTOMY, DON'T DROP **TOO** LOW.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "The 2026 AHA/ASA stroke guideline: intensive SBP lowering below 140 after thrombectomy is not recommended.",
+"ask": "Post-thrombectomy, full reperfusion, SBP 152. The order says nicardipine to SBP under 130. Your move?",
+"sources": [
+"Prabhakaran S et al. 2026 AHA/ASA Acute Ischemic Stroke Guideline. Stroke 2026. PMID 41582814",
+"Nam HS et al. OPTIMAL-BP. JAMA 2023. PMID 37668619"
+],
+"claimed": null
+},
+{
+"id": "B10",
+"series": "main",
+"status": "live",
+"title": "VAP prevention: toothbrushing, not CHG",
+"hook": "BRUSH THE TEETH. **SKIP** THE CHG.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence"
+],
+"why": "SHEA/IDSA/APIC made toothbrushing without chlorhexidine an essential practice; a 2024 meta-analysis linked brushing to less pneumonia.",
+"ask": "The oral kit has foam swabs and CHG rinse. Intubated day 4. No toothbrush in the room. Your move?",
+"sources": [
+"Klompas M et al. Strategies to prevent VAP, VAE and NV-HAP: 2022 Update. Infect Control Hosp Epidemiol 2022. PMID 35589091",
+"Ehrenzeller S, Klompas M. Daily Toothbrushing and Hospital-Acquired Pneumonia. JAMA Intern Med 2024. PMID 38109100"
+],
+"claimed": null
+},
+{
+"id": "B11",
+"series": "main",
+"status": "live",
+"title": "Prone positioning safety",
+"hook": "FLIP THEM. KEEP THEM **SAFE**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "ATS 2024 kept the strong recommendation for proning in severe ARDS and flagged underuse. Outside surges, teams prone rarely and get rusty.",
+"ask": "Hour 10 prone. SpO2 suddenly 70% and the ETT may be displaced. Your move?",
+"sources": [
+"Qadir N et al. ATS ARDS Guideline Update. Am J Respir Crit Care Med 2024. PMID 38032683",
+"Guérin C et al. PROSEVA. NEJM 2013. PMID 23688302"
+],
+"claimed": null
+},
+{
+"id": "B12",
+"series": "main",
+"status": "live",
+"title": "Family presence during resuscitation",
+"hook": "THEY CAN **STAY**. HERE'S HOW.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "The 2025 AHA Ethics chapter calls family presence the recommended approach in most situations, with a dedicated support person.",
+"ask": "Code in room 12. The daughter is in the hall: \"Can I see her?\" The charge nurse is on compressions. Your move?",
+"sources": [
+"Elmer J et al. Part 3: Ethics, 2025 AHA Guidelines. Circulation 2025. PMID 41122890",
+"Jabre P et al. Family presence during CPR. NEJM 2013. PMID 23484827"
+],
+"claimed": null
+},
+{
+"id": "B13",
+"series": "main",
+"status": "live",
+"title": "Status epilepticus: start the clock",
+"hook": "FIVE MINUTES. START THE **CLOCK**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "First benzodiazepine doses routinely fall below guideline doses, and the nurse is the one timing and preparing.",
+"ask": "Float patient, generalized seizure started at 14:02. It's 14:06. The only order: lorazepam 1 mg IV PRN. Your move?",
+"sources": [
+"Sathe AG et al. Benzodiazepine underdosing in ESETT. Epilepsia 2021. PMID 33567109"
+],
+"claimed": null
+},
+{
+"id": "B14",
+"series": "main",
+"status": "live",
+"title": "CRRT citrate anticoagulation: the calcium watch",
+"hook": "CITRATE IN. CALCIUM **WATCH**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "Citrate is the KDIGO-suggested CRRT anticoagulant; accumulation is a rare problem the bedside nurse spots first.",
+"ask": "CRRT on citrate. Systemic ionized calcium falling despite calcium increases. Post-liver-transplant. Your move?",
+"sources": [
+"KDIGO Clinical Practice Guideline for Acute Kidney Injury, 2012 (rec 5.3.2.2)",
+"Pachisia AV et al. Protocolized Regional Citrate Anticoagulation. Indian J Crit Care Med 2024. PMID 39360210"
+],
+"claimed": null
+},
+{
+"id": "C1",
+"series": "main",
+"status": "hold",
+"title": "Landiolol: the 4-minute IV beta-blocker",
+"hook": "HALF-LIFE FOUR **MINUTES**. TITRATE LIKE IT.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "FDA approved landiolol in November 2024 for rapid AF and SVT: the first new IV beta-blocker since esmolol.",
+"ask": "POD 2 CABG, AF in the 140s, landiolol at 18 mcg/kg/min. MAP drifts to 58. Your move?",
+"sources": [
+"FDA Drug Trials Snapshots: Rapiblyk",
+"Whitehouse T et al. STRESS-L. JAMA 2023. PMID 37877587"
+],
+"claimed": null
+},
+{
+"id": "C2",
+"series": "main",
+"status": "live",
+"title": "Andexxa withdrawn: factor Xa reversal now",
+"hook": "THE REVERSAL AGENT YOU KNEW IS **GONE**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "In December 2025 FDA said Andexxa's risks outweigh its benefits and US sales ended. Any card that still says \"give Andexxa\" is now wrong.",
+"ask": "82-year-old on apixaban, GCS 14 → 11, ICH on CT. \"Get the reversal.\" What's in your Pyxis? Your move?",
+"sources": [
+"FDA. Update on Safety of Andexxa: FDA Safety Communication, Dec 18, 2025",
+"Connolly SJ et al. ANNEXA-I. NEJM 2024. PMID 38749032"
+],
+"claimed": null
+},
+{
+"id": "C3",
+"series": "main",
+"status": "live",
+"title": "TNK is not tPA: thrombolytic dose errors",
+"hook": "SAME CLASS, DIFFERENT DOSE, **DIFFERENT** MAX.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "Tenecteplase was approved for stroke in March 2025: a single bolus with a 25 mg max for stroke versus 50 mg for STEMI. Wrong dose is the top error type.",
+"ask": "Stroke code on your unit. Pharmacy sends a 50 mg TNK kit. The patient is 110 kg. Your move?",
+"sources": [
+"Ro M et al. Alteplase- and tenecteplase-related errors. Patient Safety (PA PSA) 2024",
+"TNKase (tenecteplase) US prescribing information"
+],
+"claimed": null
+},
+{
+"id": "C4",
+"series": "main",
+"status": "live",
+"title": "Pulse oximetry and occult hypoxemia",
+"hook": "THE SpO2 CAN **LIE**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence",
+"New device or tech"
+],
+"why": "FDA's 2025 draft guidance requires oximeter accuracy across skin tones; a 2025 ICU cohort of 36,280 patients linked SpO2–SaO2 gaps to mortality.",
+"ask": "4 L nasal cannula reading 93%, but tachypneic, confused and newly tachycardic. The team wants to wean. Your move?",
+"sources": [
+"FDA. Updated recommendations for pulse oximeters across skin tones. Jan 6, 2025",
+"Saidy S et al. Pulse oximetry discrepancies and occult hypoxemia in ICU patients. J Intensive Care Med 2025. PMID 40665879"
+],
+"claimed": null
+},
+{
+"id": "C5",
+"series": "main",
+"status": "live",
+"title": "Patient arrives wearing a CGM",
+"hook": "THE SENSOR IS NOT THE **METER**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "Patients increasingly arrive wearing their own Dexcom or Libre, and no CGM is FDA-cleared for hospital use yet.",
+"ask": "A personal Dexcom alarms LOW 62. The patient is talking and not diaphoretic. MRI in an hour. Your move?",
+"sources": [
+"ADA. Diabetes Care in the Hospital: Standards of Care 2026. Diabetes Care 2026. PMID 41358892",
+"Santamaria JD et al. CGM accuracy in critically ill patients. Crit Care Resusc 2025. PMID 41146739"
+],
+"claimed": null
+},
+{
+"id": "C6",
+"series": "main",
+"status": "live",
+"title": "CONCERN trial: your charting is a vital sign",
+"hook": "YOUR WORRY SHOWS UP IN YOUR **CHARTING**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence",
+"New device or tech"
+],
+"why": "A 2025 Nature Medicine trial of 60,893 encounters: AI built on nurses' surveillance patterns predicted deterioration, with a mortality signal.",
+"ask": "Nothing is abnormal, but you've rechecked vitals three times in two hours and charted \"seems off.\" Your move?",
+"sources": [
+"Rossetti SC et al. Real-time surveillance system for patient deterioration. Nat Med 2025. PMID 40175738"
+],
+"claimed": null
+},
+{
+"id": "C7",
+"series": "main",
+"status": "live",
+"title": "Ultrasound-guided PIV for difficult access",
+"hook": "STOP **FISHING**. SCAN FIRST.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"New device or tech"
+],
+"why": "The 2024 INS Standards are current, and a 2025 meta-analysis found ultrasound nearly doubles first-attempt success in difficult access.",
+"ask": "Two failed sticks, edematous, and you need a second line for a new drip. The ultrasound is in clean utility. Your move?",
+"sources": [
+"Nickel B et al. Infusion Therapy Standards of Practice, 9th ed. J Infus Nurs 2024. PMID 38211609",
+"Anderssen LM et al. Ultrasound-guided vs landmark PIV: meta-analysis. J Vasc Access 2025. PMID 40574336"
+],
+"claimed": null
+},
+{
+"id": "C9",
+"series": "main",
+"status": "live",
+"title": "BLING III: same antibiotic, longer drip",
+"hook": "SAME DRUG, SAME DOSE, **LONGER** DRIP.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "BLING III (JAMA 2024; 7,031 patients): continuous beta-lactam infusions raised clinical cure. Whether the infusion actually runs is nursing.",
+"ask": "Meropenem on a 3-hour extended infusion. You're out of lumens for a new pressor and pip-tazo. Pharmacy is 20 minutes away. Your move?",
+"sources": [
+"Dulhunty JM et al. BLING III. JAMA 2024. PMID 38864155",
+"Abdul-Aziz MH et al. Prolonged vs intermittent beta-lactam infusions: meta-analysis. JAMA 2024. PMID 38864162"
+],
+"claimed": null
+},
+{
+"id": "C10",
+"series": "main",
+"status": "hold",
+"title": "Headband rapid EEG",
+"hook": "SILENT SEIZURES DON'T **SHAKE**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "Point-of-care EEG headbands are applied by bedside staff in minutes.",
+"ask": "Post-arrest, off sedation 12 hours, not waking. The EEG tech can't come until morning. Your move?",
+"sources": [
+"Gururangan K et al. Point-of-care EEG during acute stroke evaluation. J Stroke Cerebrovasc Dis 2025. PMID 39549970"
+],
+"claimed": null
+},
+{
+"id": "C11",
+"series": "main",
+"status": "hold",
+"title": "Smart pump–EHR auto-programming",
+"hook": "AUTO-PROGRAMMED IS NOT AUTO-**CHECKED**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New device or tech"
+],
+"why": "Pump–EHR interoperability improves safety and documentation, but workarounds defeat it.",
+"ask": "The pump auto-populates norepi 8 mcg/min, but the bag hanging is double-strength. Your move?",
+"sources": [
+"Sowan A et al. Smart pump–EHR interoperability: systematic review. Intensive Crit Care Nurs 2026. PMID 42486746"
+],
+"claimed": null
+},
+{
+"id": "C12",
+"series": "main",
+"status": "live",
+"title": "Waveform capnography during CPR",
+"hook": "WATCH THE **WAVEFORM**, NOT THE CLOCK.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"New evidence",
+"High-risk, low-frequency"
+],
+"why": "AHA 2025: waveform capnography confirms the tube, an abrupt ETCO2 rise may signal ROSC, and no cutoff may be used in non-intubated patients.",
+"ask": "Minute 6, intubated, ETCO2 8 mmHg for two cycles, then it jumps to 38. Your move?",
+"sources": [
+"Wigginton JG et al. Part 9: Adult Advanced Life Support, 2025 AHA Guidelines. Circulation 2025. PMID 41122884"
+],
+"claimed": null
+},
+{
+"id": "C13",
+"series": "main",
+"status": "live",
+"title": "IV push safety during fluid and drug shortages",
+"hook": "SHORTAGE DOESN'T MEAN **SHORTCUT**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"High-risk, low-frequency"
+],
+"why": "Shortage conversions from piggyback to IV push are when IV push safety rules get broken.",
+"ask": "Mini-bags are on allocation. New order: pantoprazole IV push, no dilution instruction. Your move?",
+"sources": [
+"ISMP. Safe Practice Guidelines for Adult IV Push Medications, 2015",
+"KFF Health News. Nationwide IV fluid shortage. Nov 19, 2024"
+],
+"claimed": null
+},
+{
+"id": "D1",
+"series": "main",
+"status": "live",
+"title": "Inhaled sedation is coming to the ICU",
+"hook": "GAS SEDATION IS AT THE **FDA**.",
+"units": [
+"All ICU"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch",
+"New device or tech"
+],
+"why": "An isoflurane ICU sedation system is under FDA review, with a decision due April 16, 2027. Caution: a 2025 trial found sevoflurane worse than propofol in ARDS. Best taught in spring 2027.",
+"ask": "An ARDS patient's family read that \"anesthesia gas sedation\" is gentler and asks why we aren't using it. Your move?",
+"sources": [
+"SESAR trial: inhaled sedation vs propofol in ARDS. JAMA 2025. PMID 40098564",
+"Sedana Medical. FDA acceptance of NDA for review. Aug 19, 2026"
+],
+"claimed": null
+},
+{
+"id": "D2",
+"series": "main",
+"status": "live",
+"title": "Sepsis endotypes: precision immunotherapy",
+"hook": "SAME SEPSIS, **DIFFERENT** IMMUNE SYSTEM.",
+"units": [
+"All ICU"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch"
+],
+"why": "ImmunoSep (JAMA 2026) was the first placebo-controlled trial to treat sepsis by immune state, with an organ-function benefit.",
+"ask": "A septic patient's ferritin is over 4,000 and the team says \"MAS.\" A new IV drug appears on the MAR. What do you watch for? Your move?",
+"sources": [
+"ImmunoSep randomized clinical trial. JAMA 2026. PMID 41359996"
+],
+"claimed": null
+},
+{
+"id": "D3",
+"series": "main",
+"status": "hold",
+"title": "Ambient AI scribes: who checks the note?",
+"hook": "WHO CHECKS THE **ROBOT'S** NOTE?",
+"units": [
+"All ICU"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch",
+"New device or tech"
+],
+"why": "The first trials of ambient AI scribes appeared in 2025–2026, and nursing versions are in pilots.",
+"ask": "An AI-drafted handoff says \"no pressors,\" but your patient is on norepi 0.08. You're about to sign. Your move?",
+"sources": [
+"Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI 2025. PMID 41497288"
+],
+"claimed": null
+},
+{
+"id": "D4",
+"series": "main",
+"status": "live",
+"title": "Hypotension Prediction Index: AI on the art line",
+"hook": "THE MONITOR SAW IT **FIRST**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch",
+"New device or tech"
+],
+"why": "An algorithm that reads the arterial waveform to predict MAP under 65 cut hypotension after cardiac surgery in a 2025 trial; fewer complications aren't proven yet.",
+"ask": "Fresh CABG. The HPI jumps to 85, but the MAP is still 72. Your move?",
+"sources": [
+"HYPE-2 randomized trial. Crit Care Med 2025. PMID 39576150",
+"HPI and postoperative complications: Bayesian meta-analysis. J Anesth 2026. PMID 41949621"
+],
+"claimed": null
+},
+{
+"id": "D5",
+"series": "main",
+"status": "live",
+"title": "Music for ICU delirium: the trial that said \"not so fast\"",
+"hook": "DID THE **MUSIC** STOP DELIRIUM?",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence",
+"Research to watch"
+],
+"why": "The largest US multicenter trial (2025) found music through headphones did not reduce delirium compared with a silence track. A clean critical-appraisal read.",
+"ask": "A family brings a speaker and wants Mom's playlist on 24/7 \"to prevent delirium.\" Your move?",
+"sources": [
+"Slow-tempo music and delirium in ventilated older adults: RCT. JAMA Intern Med 2025. PMID 41082215"
+],
+"claimed": null
+},
+{
+"id": "D6",
+"series": "main",
+"status": "live",
+"title": "Nebulized antibiotics to prevent VAP",
+"hook": "CAN A **NEBULIZER** PREVENT VAP?",
+"units": [
+"All ICU"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch"
+],
+"why": "Three days of inhaled amikacin cut VAP in a 2023 trial, with no survival benefit in later meta-analyses. Not in US guidelines yet.",
+"ask": "Vent day 4. The team asks: \"We could nebulize amikacin to prevent VAP. Thoughts from nursing?\" Your move?",
+"sources": [
+"AMIKINHAL. NEJM 2023. PMID 37888914",
+"Prophylactic inhaled antibiotics: meta-analysis. Lung 2025. PMID 40617974"
+],
+"claimed": null
+},
+{
+"id": "D7",
+"series": "main",
+"status": "live",
+"title": "A2B trial: dex or clonidine vs propofol",
+"hook": "DEX DIDN'T **SPEED** EXTUBATION.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"New evidence"
+],
+"why": "A2B (JAMA 2025; 1,404 patients): alpha-2 sedation didn't speed extubation versus propofol and caused more agitation and bradycardia.",
+"ask": "Switched to dex \"to help them wake up for extubation.\" Now HR 46 and pulling at lines. Your move?",
+"sources": [
+"A2B randomized clinical trial. JAMA 2025. PMID 40388916"
+],
+"claimed": null
+},
+{
+"id": "D8",
+"series": "main",
+"status": "hold",
+"title": "Virtual reality in the ICU",
+"hook": "A **HEADSET** FOR ICU ANXIETY?",
+"units": [
+"All ICU"
+],
+"template": "Horizon",
+"hot": [
+"Research to watch"
+],
+"why": "Meta-analyses suggest VR may reduce ICU anxiety, at low certainty.",
+"ask": "A vendor offers free VR headsets. Your anxious BiPAP patient wants to try one. Your move?",
+"sources": [
+"VR for symptom management in adult ICU: meta-analysis. Int J Nurs Stud 2025. PMID 41046820"
+],
+"claimed": null
+},
+{
+"id": "E1",
+"series": "main",
+"status": "live",
+"title": "SGLT2 inhibitors: euglycemic DKA after cardiac surgery",
+"hook": "NORMAL SUGAR, **SICK** PATIENT.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"New evidence"
+],
+"why": "A 2026 CTICU study found postop ketoacidosis in 17 of 28 SGLT2-inhibitor users despite normal glucose, sometimes after the recommended preop hold.",
+"ask": "POD 1 CABG. Glucose 142, bicarb 16, anion gap 18, lactate normal, nauseated. Home med: empagliflozin. Your move?",
+"sources": [
+"Postoperative ketoacidosis in cardiac surgery patients on SGLT2 inhibitors. J Cardiothorac Vasc Anesth 2026. PMID 41365754",
+"SGLT-2 inhibitor euglycemic DKA after cardiac surgery: case series. J Cardiothorac Surg 2026. PMID 42032725"
+],
+"claimed": null
+},
+{
+"id": "E2",
+"series": "main",
+"status": "live",
+"title": "HIT after bypass: reading the platelet curve",
+"hook": "THE SECOND **DROP** IS THE TELL.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"New evidence"
+],
+"why": "AATS published its first cardiac-surgery HIT consensus in 2026. The nurse trending labs often sees the second platelet fall first.",
+"ask": "POD 7 AVR. Platelets 95 → 160 by POD 4, now 82. A new cool, mottled left foot. Heparin flush on the art line. Your move?",
+"sources": [
+"Chatterjee S et al. 2026 AATS Expert Consensus: HIT in Cardiac Surgery. J Thorac Cardiovasc Surg 2026. PMID 42092507",
+"Ampatzidou F et al. Postoperative thrombocytopenia in cardiac surgery. J Clin Med 2025. PMID 41464670"
+],
+"claimed": null
+},
+{
+"id": "E3",
+"series": "main",
+"status": "live",
+"title": "Delayed stroke after cardiac surgery: last known well",
+"hook": "LAST SEEN WELL WAS **YESTERDAY**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"New evidence"
+],
+"why": "Most post-cardiac-surgery strokes are found after POD 1, and thrombectomy only helps if the clock is known.",
+"ask": "POD 2 CABG, 06:00 assessment: new left arm drift. The last normal neuro check was 22:00. Your move?",
+"sources": [
+"Amundson B et al. Timing of recognition for perioperative strokes after cardiac surgery. J Stroke Cerebrovasc Dis 2020. PMID 33007681",
+"Tong X et al. Thrombectomy for stroke after cardiac surgery. J Am Heart Assoc 2025. PMID 40314362"
+],
+"claimed": null
+},
+{
+"id": "E4",
+"series": "main",
+"status": "live",
+"title": "Cefepime neurotoxicity",
+"hook": "NEW CONFUSION? CHECK THE **ANTIBIOTIC**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"New evidence"
+],
+"why": "The ACORN trial found more delirium and coma with cefepime than pip-tazo, and kidney impairment raises the odds about tenfold. ICU delirium hides it.",
+"ask": "Day 3 of cefepime, creatinine doubled. Now myoclonic jerks and she doesn't know where she is. Your move?",
+"sources": [
+"Qian ET et al. ACORN: Cefepime vs Piperacillin-Tazobactam. JAMA 2023. PMID 37837651",
+"Predisposing factors for cefepime neurotoxicity: meta-analysis. Br J Clin Pharmacol 2025. PMID 40523836"
+],
+"claimed": null
+},
+{
+"id": "E5",
+"series": "main",
+"status": "live",
+"title": "Dexmedetomidine withdrawal",
+"hook": "DEX OFF, BLOOD PRESSURE **UP**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for"
+],
+"why": "About a third of adults on dex for 72 hours or more show withdrawal, often misread as pain, delirium or \"needs more sedation.\"",
+"ask": "Dex stopped at 08:00 after 5 days. By noon: BP 178/95, HR 118, RASS +2, CAM-ICU positive. Your move?",
+"sources": [
+"Kim CS et al. Dexmedetomidine withdrawal after prolonged infusion. Clin Ther 2024. PMID 39379223"
+],
+"claimed": null
+},
+{
+"id": "E6",
+"series": "main",
+"status": "live",
+"title": "Device-related pressure injuries, including mucosa",
+"hook": "THE TUBE IS THE **WOUND**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"Nursing science"
+],
+"why": "The 2025 International Guideline puts device-related pressure injury in about 1 in 5 critical care patients. Prevention is nursing work.",
+"ask": "Vented day 4 on norepi and vaso. During oral care, a pale, indented strip on the lower lip under the ETT holder. Your move?",
+"sources": [
+"NPIAP/EPUAP/PPPIA. International Guideline, 4th ed.: Device-Related Pressure Injuries. 2025",
+"Erbay Dallı Ö et al. Device-related pressure injury training for ICU nurses. Intensive Crit Care Nurs 2024. PMID 38215558"
+],
+"claimed": null
+},
+{
+"id": "E7",
+"series": "main",
+"status": "live",
+"title": "Refeeding syndrome in the ICU",
+"hook": "FEEDS ON, PHOSPHATE **CRASHING**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for"
+],
+"why": "About 1 in 4 medical ICU patients meet refeeding criteria, and nurses see the phosphate and potassium trend first.",
+"ask": "Day 2 of tube feeds, 45 kg, 10 days of poor intake. Phosphate 3.1 → 1.4, new weakness, failing SBT. Your move?",
+"sources": [
+"Tongyoo S et al. Refeeding syndrome among critically ill patients. Nutr Clin Pract 2025. PMID 38864503",
+"ASPEN Consensus Recommendations for Refeeding Syndrome. Nutr Clin Pract 2020. PMID 32115791"
+],
+"claimed": null
+},
+{
+"id": "E8",
+"series": "main",
+"status": "live",
+"title": "Propofol infusion syndrome",
+"hook": "WHEN PROPOFOL **TURNS**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Things to look for",
+"High-risk, low-frequency"
+],
+"why": "PRIS looks like worsening shock, and most cases are already on a pressor, so it hides in plain sight.",
+"ask": "Day 4, propofol 60 mcg/kg/min, norepi climbing. New RBBB, K 5.9, CK rising, lipemic sample. Your move?",
+"sources": [
+"Roberts RJ et al. Incidence of propofol-related infusion syndrome. Crit Care 2009. PMID 19874582",
+"Hemphill S et al. Propofol infusion syndrome: structured review. Br J Anaesth 2019. PMID 30857601"
+],
+"claimed": null
+},
+{
+"id": "F1",
+"series": "main",
+"status": "live",
+"title": "Alarm customization: reading a study that \"failed\"",
+"hook": "SILENCE THE **NOISE**, NOT THE MONITOR.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Nursing science"
+],
+"why": "A nurse-led alarm project in an academic cardiothoracic ICU saw alarms go up after training. Why that happened is the lesson.",
+"ask": "POD 1 CABG with chronic AF at 110. The HR-high alarm has fired 40 times since 07:00 and you're about to silence it again. Your move?",
+"sources": [
+"Arkilic LZ et al. Alarm Fatigue and Monitor Customization. Crit Care Nurse 2024. PMID 38555968",
+"AACN Practice Alert: Managing Alarms in Acute Care"
+],
+"claimed": null
+},
+{
+"id": "F2",
+"series": "main",
+"status": "live",
+"title": "Eye masks and earplugs after cardiac surgery",
+"hook": "THE CHEAPEST **SLEEP** INTERVENTION YOU'RE SKIPPING.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Evidence Brief",
+"hot": [
+"Nursing science",
+"New evidence"
+],
+"why": "Two 2025–2026 trials in cardiac surgery patients: masks and earplugs improved sleep, and one cut opioid use. Neither showed a delirium benefit.",
+"ask": "POD 1 valve, extubated, CAM-negative, \"didn't sleep at all,\" asks for something to help. Your move?",
+"sources": [
+"Gayatri A et al. Nonpharmacological interventions on sleep in cardiac surgery: RCT. J Cardiothorac Vasc Anesth 2026. PMID 40947339",
+"Özkan et al. Earplugs and eye masks in cardiovascular ICU: 3-arm RCT. Nurs Crit Care 2026. PMID 41920084"
+],
+"claimed": null
+},
+{
+"id": "F3",
+"series": "main",
+"status": "live",
+"title": "Interruptions during IV pump programming",
+"hook": "ONE **INTERRUPTION** AT THE PUMP.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Nursing science"
+],
+"why": "In three academic ICUs, almost half of IV pump tasks were interrupted, and phone calls caused the longest breaks.",
+"ask": "Halfway through a norepi titration on channel C, your phone goes off and a colleague asks about a bed. Your move?",
+"sources": [
+"Vital CJ et al. Interruptions During IV Smart Pump Medication Administration in ICUs. J Patient Saf 2026. PMID 41140292",
+"Schroers G et al. Interruptions and medication administration errors: scoping review. J Adv Nurs 2026. PMID 40574499"
+],
+"claimed": null
+},
+{
+"id": "F5",
+"series": "main",
+"status": "live",
+"title": "Prophylactic silicone foam sacral dressings",
+"hook": "FOAM BEFORE THE **SORE**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Nursing science",
+"New evidence"
+],
+"why": "A 2026 network meta-analysis of 11 trials: multilayer silicone foam has the most consistent evidence for preventing sacral injury, on top of turning.",
+"ask": "8 hours post-op CABG, on three pressors, \"too unstable to turn,\" sacral foam already on. Your move?",
+"sources": [
+"Yang et al. Prophylactic dressings for pressure injury prevention: network meta-analysis. Nurs Crit Care 2026. PMID 43021737"
+],
+"claimed": null
+},
+{
+"id": "F6",
+"series": "main",
+"status": "live",
+"title": "Missed care hides in the ABCDEF bundle",
+"hook": "WHAT DIDN'T GET **DONE** TODAY?",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Nursing science"
+],
+"why": "A 2026 study of 26,469 ICU shifts measured missed care as ABCDEF bundle elements not done, shift by shift.",
+"ask": "It's 18:30, the patient is still on propofol, and nobody did an awakening trial today. Your move?",
+"sources": [
+"Blatter et al. ABCDEF non-adherence as an indicator of missed care. Int J Nurs Stud 2026. PMID 42556021"
+],
+"claimed": null
+},
+{
+"id": "F7",
+"series": "main",
+"status": "live",
+"title": "Nurse-driven Foley removal: the protocol nobody uses",
+"hook": "YOU CAN PULL THAT **FOLEY**.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Nursing science"
+],
+"why": "Nurse-led CAUTI bundles keep working, yet one SoCal trauma center found its removal protocol used for only about 1 in 10 ICU patients.",
+"ask": "POD 2 CABG, off pressors, diuresing, walking to the chair. The Foley is still in \"for strict I&O.\" Your move?",
+"sources": [
+"Riley et al. Nurse-led CAUTI bundles: four-year study. Appl Nurs Res 2025. PMID 40921508",
+"Makar et al. Nurse-driven catheter removal in TBI. J Healthc Qual 2025. PMID 40279521"
+],
+"claimed": null
+},
+{
+"id": "F8",
+"series": "main",
+"status": "live",
+"title": "OR-to-ICU handoff: structure the arrival",
+"hook": "HANDS OFF, THEN **HANDOFF**.",
+"units": [
+"5 West",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"Nursing science",
+"High-risk, low-frequency"
+],
+"why": "A 2025 nurse-led project in an academic CTICU built a structured OR-to-ICU handoff with a position map.",
+"ask": "A fresh valve rolls in. Anesthesia starts report while you're still transducing lines, and the surgeon is talking to the family. Your move?",
+"sources": [
+"Kirk et al. An OR to ICU Handoff That Is More Than a Handshake. Crit Care Nurs Q 2025. PMID 41021688"
+],
+"claimed": null
+},
+{
+"id": "G1",
+"series": "main",
+"status": "live",
+"title": "CAR-T and bispecific patients: CRS and ICANS",
+"hook": "AFTER CAR-T, FEVER MEANS **CRS** FIRST.",
+"units": [
+"All ICU",
+"FP ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Growing population",
+"Things to look for"
+],
+"why": "FDA dropped the CAR-T REMS in June 2025, so more patients reach ICUs outside cellular-therapy units. Outpatient bispecifics cause the same picture.",
+"ask": "Day 6 after CAR-T, Tmax 38.6, MAP 64, and today he can't write a full sentence on the ICE task. Your move?",
+"sources": [
+"Lee DW et al. ASTCT Consensus Grading for CRS and Neurologic Toxicity. Biol Blood Marrow Transplant 2019. PMID 30592986",
+"FDA. FDA Eliminates REMS for Autologous CAR T Cell Immunotherapies. June 26, 2025"
+],
+"claimed": null
+},
+{
+"id": "G2",
+"series": "main",
+"status": "live",
+"title": "Immunotherapy \"Triple M\": the heart behind the droopy eyelid",
+"hook": "DROOPY EYELID ON IMMUNOTHERAPY? CHECK THE **HEART**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Growing population",
+"Things to look for"
+],
+"why": "Checkpoint-inhibitor myocarditis with myositis and myasthenia first looks neurologic or respiratory, while the heart is the lethal part.",
+"ask": "Admitted for a \"COPD flare,\" got pembrolizumab 3 weeks ago. New ptosis, weak cough, new bundle branch block on tele. Your move?",
+"sources": [
+"Wei M et al. ICI myositis, myocarditis and myasthenia overlap. Front Immunol 2026. PMID 42591394",
+"Fan Y et al. ICI-related myocarditis. Oncologist 2025. PMID 40996334"
+],
+"claimed": null
+},
+{
+"id": "G3",
+"series": "main",
+"status": "live",
+"title": "Medetomidine (\"rhino tranq\") withdrawal",
+"hook": "NOT YOUR USUAL OPIOID **WITHDRAWAL**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Growing population",
+"Things to look for"
+],
+"why": "A CDC alert (April 2026): medetomidine in the fentanyl supply causes severe withdrawal that often needs ICU care. Found in LA, not yet common.",
+"ask": "12 hours after his last fentanyl: BP 204/128, HR 146, vomiting, alert one minute and confused the next. Your move?",
+"sources": [
+"CDC HAN 00527: Medetomidine in the U.S. Illegal Fentanyl Supply. Apr 2, 2026",
+"Severe Fentanyl Withdrawal Associated With Medetomidine: Philadelphia. J Addict Med 2026. PMID 40747932"
+],
+"claimed": null
+},
+{
+"id": "G4",
+"series": "main",
+"status": "live",
+"title": "Candida auris: the colonized patient",
+"hook": "QUAT WIPES DON'T KILL **C. AURIS**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Growing population"
+],
+"why": "US cases rise every year, colonization can last over 4 years, and quat-only wipes don't work.",
+"ask": "A trached patient from a vent SNF. Last month's swab was negative; positive in 2024. Transport is waiting. Your move?",
+"sources": [
+"CDC. Infection Control Guidance: Candida auris",
+"Lyman M et al. Worsening Spread of Candida auris in the US. Ann Intern Med 2023. PMID 36940442"
+],
+"claimed": null
+},
+{
+"id": "G5",
+"series": "main",
+"status": "live",
+"title": "Measles is back: suspect, isolate, notify",
+"hook": "FEVER, RASH, COUGH? **N95** BEFORE YOU ENTER.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Growing population",
+"High-risk, low-frequency"
+],
+"why": "US measles cases in 2026 are more than double all of 2025, and immunocompromised patients may never get the rash.",
+"ask": "A 34-year-old, T 104, red eyes, cough, rash starting at the hairline, in a regular room with the door open. Your move?",
+"sources": [
+"CDC. Measles Cases and Outbreaks",
+"CDC. Infection Prevention and Control for Measles in Healthcare Settings"
+],
+"claimed": null
+},
+{
+"id": "G8",
+"series": "main",
+"status": "live",
+"title": "Clinical Frailty Scale: the nurse's part in goals of care",
+"hook": "AGE IS A NUMBER. **FRAILTY** IS A SCORE.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Growing population",
+"Nursing science"
+],
+"why": "In patients 65 and older, frailty, not age, predicts ICU death, and nurses often collect the baseline from family.",
+"ask": "82-year-old in septic shock. Her daughter says she needed help bathing and hadn't left the house in months. Nobody wrote it down. Your move?",
+"sources": [
+"Bruno RR et al. Clinical Frailty Scale for mortality prediction in older ICU patients. Ann Intensive Care 2023. PMID 37133796"
+],
+"claimed": null
+},
+{
+"id": "H1",
+"series": "mcs",
+"status": "live",
+"title": "IABP part 1: read the waveform",
+"hook": "TIMING IS EVERYTHING: **EARLY** INFLATION HURTS.",
+"units": [
+"5 West",
+"FP ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"High-risk, low-frequency"
+],
+"why": "5 West is the IABP unit. Timing errors stay silent until someone reads the augmented waveform, and the bedside nurse looks at it most.",
+"ask": "On a 1:2 tracing, assisted end-diastolic pressure is higher than unassisted and the MAP is sagging. Your move?",
+"sources": [
+"Farkas J. Intra-aortic balloon pump. Internet Book of Critical Care, 2024",
+"Asber SR et al. Nursing Management of Acute Mechanical Circulatory Support Devices. Crit Care Nurse 2020. PMID 32006040"
+],
+"claimed": null
+},
+{
+"id": "H2",
+"series": "mcs",
+"status": "live",
+"title": "IABP part 2: position, limb, leak, transport",
+"hook": "LEFT ARM, URINE, TUBING: CHECK **EVERY** HOUR.",
+"units": [
+"5 West"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"High-risk, low-frequency"
+],
+"why": "Migration, limb ischemia and balloon rupture are seen at the bedside first, and 5 West nurses travel with IABP patients.",
+"ask": "Your IABP patient's urine output fell from 60 to 10 mL/h over 2 hours. The left radial pulse is strong. Your move?",
+"sources": [
+"Motia N et al. Complications of IABP treatment: systematic review. Nurs Crit Care 2024. PMID 39340277",
+"de Jong MM et al. Vascular complications following IABP. Perfusion 2018. PMID 28816093"
+],
+"claimed": null
+},
+{
+"id": "H3",
+"series": "mcs",
+"status": "live",
+"title": "Shock stages: spotting the patient who needs more than pressors",
+"hook": "RISING LACTATE IS A **DEADLINE**.",
+"units": [
+"5 West",
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"Things to look for"
+],
+"why": "A 5 West patient failing IABP and pressors leaves for Impella or ECMO. The bedside nurse usually sees the trend first.",
+"ask": "IABP plus norepi and epi. Lactate 2.4 → 3.1 → 3.8 over 6 hours, newly confused, urine 15 mL/h. Your move?",
+"sources": [
+"Naidu SS et al. SCAI SHOCK Stage Classification Expert Consensus Update. J Soc Cardiovasc Angiogr Interv 2022. PMID 39130139",
+"Tehrani BN et al. Standardized Team-Based Care for Cardiogenic Shock. J Am Coll Cardiol 2019. PMID 30947919"
+],
+"claimed": null
+},
+{
+"id": "H8",
+"series": "mcs",
+"status": "live",
+"title": "Packing for 4 South: prep and transfer",
+"hook": "PREP **BEFORE** THEY SAY GO.",
+"units": [
+"5 West"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"High-risk, low-frequency"
+],
+"why": "When the shock team says go, the 5 West nurse has the pre-placement checklist, the IABP transport and the handoff to 4 South.",
+"ask": "Shock team: \"Cath lab in 20 minutes, Impella, then 4 South.\" You have an IABP, three drips and a family in the waiting room. Your move?",
+"sources": [
+"Naidu SS et al. SCAI SHOCK Stage Classification Expert Consensus Update. J Soc Cardiovasc Angiogr Interv 2022. PMID 39130139"
+],
+"claimed": null
+},
+{
+"id": "H4",
+"series": "mcs",
+"status": "live",
+"title": "Impella 101 for the paired nurse",
+"hook": "PINK URINE IS NOT A **COLOR**.",
+"units": [
+"FP ICU",
+"5 West"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"New device or tech"
+],
+"why": "Float Pool nurses get paired at Impella bedsides. Know what the device does, what trouble looks like, and what not to touch.",
+"ask": "You're the CRRT nurse in a 4 South room. The Impella patient's Foley turns rose-colored and the 4 South nurse is at lunch. Your move?",
+"sources": [
+"Møller JE et al. DanGer Shock. NEJM 2024. PMID 38587239",
+"Kanenawa K et al. Standardized Impella management pathway. J Intensive Care 2026. PMID 42723063"
+],
+"claimed": null
+},
+{
+"id": "H5",
+"series": "mcs",
+"status": "live",
+"title": "Sharing the room with VA-ECMO",
+"hook": "CHECK THE **RIGHT** HAND FIRST.",
+"units": [
+"FP ICU",
+"5 West"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"High-risk, low-frequency"
+],
+"why": "The paired nurse may be first to see chatter, bleeding or a falling right-hand SpO2: enough circuit literacy to recognize and call, not manage.",
+"ask": "Right-hand SpO2 84%, toe probe 100%, ECMO flows stable. Your move?",
+"sources": [
+"Lorusso R et al. ELSO Interim Guidelines for VA ECMO in Adult Cardiac Patients. ASAIO J 2021. PMID 34339398",
+"Torre DE et al. Harlequin Syndrome in VA-ECMO and ECPELLA. Rev Cardiovasc Med 2025. PMID 40927093"
+],
+"claimed": null
+},
+{
+"id": "H6",
+"series": "mcs",
+"status": "live",
+"title": "CRRT on an ECMO patient",
+"hook": "TWO CIRCUITS, ONE **AIR** BUBBLE AWAY.",
+"units": [
+"FP ICU",
+"4 South"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer",
+"High-risk, low-frequency"
+],
+"why": "This is the Float Pool nurse's job in the MCS room. With CRRT tied into the ECMO circuit, pressure alarms behave differently, and a mistake can put air into the pump.",
+"ask": "Integrated CRRT keeps alarming \"access pressure extremely positive.\" The 4 South nurse is mid-dressing change. Your move?",
+"sources": [
+"Tomovic M et al. Renal replacement therapy in patients under ECMO: narrative review. Crit Care 2026. PMID 42069650",
+"Selewski DT, Wille KM. CRRT in patients treated with ECMO. Semin Dial 2021. PMID 33765346"
+],
+"claimed": null
+},
+{
+"id": "H7",
+"series": "mcs",
+"status": "hold",
+"title": "The durable LVAD patient in your ICU",
+"hook": "NO PULSE? THAT'S **NORMAL** HERE.",
+"units": [
+"All ICU"
+],
+"template": "Evidence Brief",
+"hot": [
+"Primer",
+"New evidence"
+],
+"why": "AHA 2025 settled the compressions question for LVAD patients with a Class 1 recommendation.",
+"ask": "Unresponsive LVAD patient: no pulse, Doppler MAP 38, ETCO2 12, controller alarming. Your move?",
+"sources": [
+"Cao et al. Part 10: Special Circumstances of Resuscitation, 2025 AHA Guidelines. Circulation 2025. PMID 41122889"
+],
+"claimed": null
+},
+{
+"id": "H9",
+"series": "mcs",
+"status": "hold",
+"title": "Limb ischemia across IABP, Impella and ECMO",
+"hook": "THE LEG TELLS YOU **FIRST**.",
+"units": [
+"All ICU"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer"
+],
+"why": "Every femoral device threatens the same leg.",
+"ask": "The cannulated leg is cool and mottled and the distal perfusion line looks kinked. Your move?",
+"sources": [
+"Jia D et al. Vascular Complications of ECMO. Crit Care Med 2020. PMID 33105148"
+],
+"claimed": null
+},
+{
+"id": "H10",
+"series": "mcs",
+"status": "hold",
+"title": "Hemolysis: the color of trouble",
+"hook": "WHAT COLOR IS THE **FOLEY**?",
+"units": [
+"FP ICU",
+"4 South",
+"5 West"
+],
+"template": "Unit In-Service",
+"hot": [
+"Primer"
+],
+"why": "Hemolysis signs and labs across pumps.",
+"ask": "Rose-colored urine, hemoglobin drifting down, LDH pending. Your move?",
+"sources": [
+"Gallone G et al. Hemolysis during microaxial flow pump support. ASAIO J 2026. PMID 40326561"
+],
+"claimed": null
+}
+]
+}

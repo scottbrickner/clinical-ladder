@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Ladder | Critical Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9e1,#15110e);--card:light-dark(#fff,#211b17);--ink:light-dark(#151312,#f1ece6);--mute:light-dark(#5d5650,#b7aea5);--line:light-dark(#d9d0c5,#3a312b);--red:light-dark(#990000,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:36px max(4vw,16px) 40px}
+.kick{font-weight:700;font-size:14px;color:var(--red);margin:0}
+h1{font:900 clamp(34px,6vw,54px)/1.02 Archivo,"Arial Black",sans-serif;letter-spacing:-.02em;margin:10px 0 12px}
+.lede{font-size:17px;max-width:60ch;margin:0 0 28px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+a.tile{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;color:var(--ink);text-decoration:none;min-height:180px}
+a.tile:hover{border-color:var(--red)}
+a.tile:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tile h2{font:900 24px/1.1 Archivo,"Arial Black",sans-serif;margin:0;text-transform:uppercase}
+.tile p{margin:0;color:var(--mute)}
+.go{margin-top:auto;font-weight:700;color:var(--red)}
+footer{margin-top:36px;border-top:2px solid var(--ink);padding-top:14px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kick">Keck Medicine of USC · NPD Critical Care</p>
+  <h1>Clinical Ladder</h1>
+  <p class="lede">Tools for staff RNs working on clinical ladder: find an in-service topic, then send your content request for review.</p>
+  <div class="tiles">
+    <a class="tile" href="topic-menu/">
+      <h2>In-Service Topic Menu</h2>
+      <p>Hot topics in critical care and cardiothoracic surgery, filterable by unit. Claim one and NPD builds the one-pager you'll teach.</p>
+      <span class="go">Browse topics →</span>
+    </a>
+    <a class="tile" href="inservice-request/">
+      <h2>In-Service Content Request</h2>
+      <p>Submit your unit-based in-service for review: title, objectives, sources and delivery plan.</p>
+      <span class="go">Open the form →</span>
+    </a>
+  </div>
+  <footer>Questions: Scott Brickner, MSN, RN, CCRN · NPD Critical Care · scott.brickner2@med.usc.edu</footer>
+</div>
+</body>
+</html>

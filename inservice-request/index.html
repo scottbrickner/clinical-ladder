@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit In-Service Content Request</title>
+<style>
+  :root{
+    --red:#990000;
+    --red-dark:#6e0000;
+    --red-light:#f5e1e1;
+    --gray-bg:#f4f4f4;
+    --border:#c9c9c9;
+    --text:#222;
+    --muted:#666;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Segoe UI",Calibri,Arial,sans-serif;
+    background:var(--gray-bg);
+    color:var(--text);
+    line-height:1.4;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 0 60px;background:#fff;}
+  header.top{
+    background:var(--red);
+    color:#fff;
+    padding:18px 24px;
+  }
+  header.top .brand{font-size:13px;font-weight:600;opacity:.9;letter-spacing:.02em;}
+  header.top h1{margin:4px 0 0;font-size:26px;font-weight:700;}
+  header.top p{margin:6px 0 0;font-size:14px;opacity:.9;max-width:640px;}
+  .notice{
+    margin:20px 24px 0;
+    background:var(--red-light);
+    border:1px solid var(--red);
+    border-radius:4px;
+    padding:12px 16px;
+    font-size:13.5px;
+    color:#5a2020;
+  }
+  .notice strong{color:var(--red);display:block;margin-bottom:4px;font-size:14px;}
+  form{padding:8px 24px 0;}
+  section{margin-top:26px;}
+  .sec-head{
+    background:var(--red);
+    color:#fff;
+    padding:9px 14px;
+    border-radius:3px;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.03em;
+    text-transform:uppercase;
+  }
+  .sec-sub{
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--muted);
+    margin:6px 2px 14px;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin-top:14px;
+  }
+  .grid.single{grid-template-columns:1fr;}
+  @media (max-width:560px){ .grid{grid-template-columns:1fr;} }
+  label{
+    display:block;
+    font-size:11.5px;
+    font-weight:700;
+    text-transform:uppercase;
+    color:#555;
+    margin-bottom:4px;
+    letter-spacing:.02em;
+  }
+  label.req::after{content:" *";color:var(--red);}
+  input[type=text], input[type=email], input[type=date], input[type=url], textarea, select{
+    width:100%;
+    padding:8px 9px;
+    font-size:14.5px;
+    font-family:inherit;
+    border:1px solid var(--border);
+    border-radius:3px;
+    background:#fff;
+    color:var(--text);
+  }
+  textarea{resize:vertical;min-height:44px;}
+  input:focus, textarea:focus, select:focus{outline:2px solid var(--red);outline-offset:1px;}
+  .field{margin-bottom:2px;}
+  .radio-row, .check-row{
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+    padding:8px 10px;
+    border:1px solid var(--border);
+    border-radius:3px;
+    margin-bottom:8px;
+    background:#fff;
+    font-size:14px;
+    cursor:pointer;
+  }
+  .radio-row:has(input:checked), .check-row:has(input:checked){
+    border-color:var(--red);
+    background:#fdf3f3;
+  }
+  .radio-row input, .check-row input{margin-top:3px;}
+  .numbered{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;}
+  .numbered .n{font-weight:700;color:var(--red);padding-top:8px;width:16px;flex:none;}
+  .numbered input, .numbered textarea{flex:1;}
+  .hint{font-size:12px;color:var(--muted);margin-top:4px;}
+  .submit-bar{
+    margin-top:32px;
+    padding-top:20px;
+    border-top:2px solid var(--border);
+  }
+  button{
+    background:var(--red);
+    color:#fff;
+    border:none;
+    padding:13px 26px;
+    font-size:15px;
+    font-weight:700;
+    border-radius:4px;
+    cursor:pointer;
+    width:100%;
+  }
+  button:hover{background:var(--red-dark);}
+  button:disabled{background:#aaa;cursor:not-allowed;}
+  button.add-btn{
+    background:#fff;
+    color:var(--red);
+    border:1px solid var(--red);
+    width:auto;
+    padding:7px 14px;
+    font-size:13px;
+    margin-top:2px;
+    margin-bottom:6px;
+  }
+  button.add-btn:hover{background:var(--red-light);}
+  button.add-btn:disabled{background:#f0f0f0;color:#999;border-color:#ccc;}
+  #status{
+    margin-top:14px;
+    padding:12px 14px;
+    border-radius:4px;
+    font-size:14px;
+    display:none;
+  }
+  #status.ok{display:block;background:#e6f4ea;border:1px solid #2e7d32;color:#1b5e20;}
+  #status.err{display:block;background:#fdecea;border:1px solid #c62828;color:#8e1a1a;}
+  footer{
+    text-align:center;
+    font-size:11.5px;
+    color:var(--muted);
+    padding:24px 24px 0;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Keck Medicine of USC &nbsp;|&nbsp; NPD &amp; Nursing Excellence</div>
+    <h1>Unit-Level In-Service Content Request</h1>
+    <p>A short planning form for staff proposing a unit in-service — keeps content focused, objectives measurable, and delivery inside a 5–8 minute microlearning window.</p>
+  </header>
+
+  <div class="notice">
+    <strong>This form is a content-planning tool, not a Clinical Ladder submission.</strong>
+    If this in-service is also going toward Clinical Ladder credit, you still need the separate Standardized In-Service Approval Form signed by unit leadership per the CL Guidebook — that process is unchanged and this form does not replace it.
+  </div>
+
+  <div class="notice" style="background:#eef5ee;border-color:#2e7d32;color:#1b4d1e;">
+    <strong>After you submit, check your email.</strong>
+    You'll receive an automatic message requesting a copy of your presentation, article, slides, or job aid — just reply to that email with the file attached, or upload it to the shared folder linked in that message.
+  </div>
+
+  <div id="menuClaim" hidden style="background:var(--red-light);border-left:4px solid var(--red);padding:10px 14px;margin:0 0 16px;border-radius:4px;font-size:15px">
+    You're claiming <strong id="menuClaimTopic"></strong> from the <a href="../topic-menu/">In-Service Topic Menu</a>. The title is filled in below; NPD will send you the one-pager kit after you submit.
+  </div>
+  <form id="reqForm" method="POST">
+    <!-- Submits directly to a Power Automate HTTP-trigger flow (see
+         "Direct-POST backend" in Unit_InService_ContentRequest_TeamsForm_
+         BuildGuide.md) — no FormSubmit.co relay, no hidden FormSubmit
+         fields needed. The flow itself sends the "reply with your file"
+         email once it receives the submission. -->
+    <section>
+      <div class="sec-head">1 &nbsp;Presenter &amp; Unit Info</div>
+      <div class="grid">
+        <div class="field"><label class="req" for="presenterName">Presenter Name(s)</label><input required id="presenterName" name="presenterName" type="text"></div>
+        <div class="field"><label for="credentials">Credentials (e.g., RN, CCRN)</label><input id="credentials" name="credentials" type="text"></div>
+        <div class="field"><label class="req" for="unit">Unit / Department</label><input required id="unit" name="unit" type="text"></div>
+        <div class="field"><label class="req" for="email">Email</label><input required id="email" name="email" type="email"></div>
+        <div class="field"><label for="dateSubmitted">Date Submitted</label><input readonly id="dateSubmitted" name="dateSubmitted" type="date"></div>
+        <div class="field"><label for="targetDeliveryDate">Target Delivery Date</label><input id="targetDeliveryDate" name="targetDeliveryDate" type="date"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">2 &nbsp;Content Overview</div>
+      <div class="grid single">
+        <div class="field"><label class="req" for="proposedTitle">Proposed Title</label><input required id="proposedTitle" name="proposedTitle" type="text"></div>
+      </div>
+      <div class="grid">
+        <div class="field"><label for="focusArea">Clinical Focus Area</label><input id="focusArea" name="focusArea" type="text" placeholder="e.g., hemodynamics, devices, safety"></div>
+        <div class="field"><label for="targetAudience">Target Audience</label><input id="targetAudience" name="targetAudience" type="text" placeholder="e.g., all RN staff, new grads"></div>
+      </div>
+
+      <label class="req" style="margin-top:16px;">Delivery Format <span style="text-transform:none;font-weight:400;color:var(--muted);">(select all that apply)</span></label>
+      <label class="radio-row"><input type="checkbox" name="deliveryFormat_opt" value="Live, in-person"> Live, in-person</label>
+      <label class="radio-row"><input type="checkbox" name="deliveryFormat_opt" value="Live, virtual (staff meeting)"> Live, virtual (staff meeting)</label>
+      <label class="radio-row"><input type="checkbox" name="deliveryFormat_opt" value="Job aid / quick-reference"> Job aid / quick-reference</label>
+      <div class="hint" id="deliveryFormatErr" style="display:none;color:var(--red);">Select at least one delivery format.</div>
+      <input type="hidden" name="deliveryFormat" id="deliveryFormatField" value="">
+
+      <label style="margin-top:10px;">Length — microlearning standard: 5–8 minutes max</label>
+      <label class="check-row"><input required type="checkbox" id="lengthConfirmed" name="lengthConfirmed_cb"> Confirmed: content fits within 5–8 minutes as scoped below. If it doesn't fit, cut content — don't extend the time.</label>
+      <input type="hidden" name="lengthConfirmed" id="lengthConfirmedField" value="">
+    </section>
+
+    <section>
+      <div class="sec-head">3 &nbsp;Learning Objectives</div>
+      <div class="sec-sub">Write 2–3 objectives using measurable action verbs. Avoid "understand" or "know" — use verbs like identify, describe, demonstrate, differentiate, prioritize.</div>
+      <div class="hint" style="margin-bottom:8px;">By the end of this session, the learner will be able to:</div>
+      <div id="objectivesContainer">
+        <div class="numbered"><span class="n">1.</span><input required class="obj-input" type="text"></div>
+        <div class="numbered"><span class="n">2.</span><input class="obj-input" type="text"></div>
+        <div class="numbered"><span class="n">3.</span><input class="obj-input" type="text"></div>
+      </div>
+      <button type="button" id="addObjectiveBtn" class="add-btn">+ Add another objective</button>
+      <div class="hint" id="objectiveCapHint" style="display:none;">If you're past 4–5 objectives, this probably won't fit in 5–8 minutes — consider splitting it into a second in-service.</div>
+    </section>
+
+    <section>
+      <div class="sec-head">4 &nbsp;Content Outline</div>
+      <div class="sec-sub">3–5 key points max — if it doesn't support an objective above, cut it.</div>
+      <div class="numbered"><span class="n">1.</span><input required name="outline1_raw" type="text"></div>
+      <div class="numbered"><span class="n">2.</span><input required name="outline2_raw" type="text"></div>
+      <div class="numbered"><span class="n">3.</span><input name="outline3_raw" type="text"></div>
+      <div class="numbered"><span class="n">4.</span><input name="outline4_raw" type="text"></div>
+      <div class="numbered"><span class="n">5.</span><input name="outline5_raw" type="text"></div>
+      <input type="hidden" name="contentOutline" id="contentOutlineField" value="">
+      <input type="hidden" name="learningObjectives" id="learningObjectivesField" value="">
+    </section>
+
+    <section>
+      <div class="sec-head">5 &nbsp;Evidence Base / Source</div>
+      <div class="grid single">
+        <div class="field"><label class="req" for="evidenceSource">Reference / Guideline / Policy Cited</label><textarea required id="evidenceSource" name="evidenceSource"></textarea></div>
+      </div>
+      <div class="grid">
+        <div class="field"><label for="evidenceDate">Date of Most Recent Evidence</label><input id="evidenceDate" name="evidenceDate" type="text" placeholder="e.g., 2024"></div>
+        <div class="field"><label for="cernerWorkflow">Applies to Cerner Documentation? If yes, note workflow</label><input id="cernerWorkflow" name="cernerWorkflow" type="text"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">6 &nbsp;Repository &amp; Dissemination</div>
+      <div class="sec-sub">For central hub indexing — tagging content now means nothing has to be re-worked later.</div>
+      <label style="margin-top:6px;">Keywords / Topical Tags <span style="text-transform:none;font-weight:400;color:var(--muted);">(select all that apply)</span></label>
+      <div class="grid">
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Hemodynamics"> Hemodynamics</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Devices &amp; Equipment"> Devices &amp; Equipment</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Patient Safety"> Patient Safety</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Infection Prevention"> Infection Prevention</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Medication Safety"> Medication Safety</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Documentation / Cerner Workflow"> Documentation / Cerner Workflow</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Communication &amp; Teamwork"> Communication &amp; Teamwork</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Emergency / Rapid Response"> Emergency / Rapid Response</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Wound Care"> Wound Care</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Pain Management"> Pain Management</label>
+        <label class="check-row"><input type="checkbox" name="tags_opt" value="Professional Development"> Professional Development</label>
+      </div>
+      <div class="field" style="margin-top:4px;"><label for="tagsOther">Other topic (optional)</label><input id="tagsOther" name="tagsOther" type="text" placeholder="If not listed above"></div>
+      <input type="hidden" name="tags" id="tagsField" value="">
+
+      <label style="margin-top:16px;">Related Service Line / Population <span style="text-transform:none;font-weight:400;color:var(--muted);">(select all that apply)</span></label>
+      <div class="grid">
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Critical Care"> Critical Care</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="ICU"> ICU</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Cardiac Surgery / CTICU"> Cardiac Surgery / CTICU</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Acute Care"> Acute Care</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Emergency"> Emergency</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Perioperative / OR"> Perioperative / OR</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Oncology"> Oncology</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Women's &amp; Children's"> Women's &amp; Children's</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Behavioral Health"> Behavioral Health</label>
+        <label class="check-row"><input type="checkbox" name="serviceLine_opt" value="Outpatient / Ambulatory"> Outpatient / Ambulatory</label>
+      </div>
+      <div class="field" style="margin-top:4px;"><label for="serviceLineOther">Other (optional)</label><input id="serviceLineOther" name="serviceLineOther" type="text" placeholder="If not listed above"></div>
+      <input type="hidden" name="serviceLine" id="serviceLineField" value="">
+      <div class="grid single">
+        <div class="field"><label for="fileLink">File(s) / Link (slides, job aid — SharePoint/OneDrive link)</label><input id="fileLink" name="fileLink" type="url" placeholder="https://..."></div>
+      </div>
+      <div class="grid">
+        <div class="field"><label for="reviewDate">Content Review Date (freshness check)</label><input id="reviewDate" name="reviewDate" type="date"></div>
+        <div class="field">
+          <label class="req">OK to Share Beyond Originating Unit?</label>
+          <label class="radio-row" style="display:inline-flex;width:auto;margin-right:8px;"><input required type="radio" name="shareBeyondUnit" value="Yes"> Yes</label>
+          <label class="radio-row" style="display:inline-flex;width:auto;"><input required type="radio" name="shareBeyondUnit" value="No"> No</label>
+        </div>
+      </div>
+    </section>
+
+    <div class="submit-bar">
+      <button type="submit" id="submitBtn">Submit Content Request</button>
+      <div id="status"></div>
+    </div>
+  </form>
+
+  <footer>Content Request Form — v1 — Sept 2026 &nbsp;|&nbsp; Independent of the Clinical Ladder Standardized In-Service Approval Form</footer>
+</div>
+
+<script>
+  // ── CONFIG ──────────────────────────────────────────────────────────────
+  // Submits directly to a Power Automate "When an HTTP request is received"
+  // flow — no FormSubmit.co relay. The flow does Parse JSON, creates the
+  // SharePoint item, and sends the presenter their "reply with your file"
+  // email itself (see "Direct-POST backend" in
+  // Unit_InService_ContentRequest_TeamsForm_BuildGuide.md for the flow
+  // build steps).
+  //
+  // PASTE THE FLOW'S HTTP POST URL HERE once you've created and saved the
+  // flow (Power Automate generates it on the trigger card after first save):
+  const POWER_AUTOMATE_URL = "https://cb8eafee1f93e9bcaf1dba3760eca1.0d.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/03/workflows/1a3b9a76f51043bea3b11ac1d9fafd2c/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=ehxON_upnX2dRoAeplHAUR1lybwvCh_J57DrfQws4fM";
+  // ────────────────────────────────────────────────────────────────────────
+
+  document.getElementById('dateSubmitted').value = new Date().toISOString().slice(0,10);
+
+  // ── Dynamic "add another objective" ───────────────────────────────────
+  const OBJECTIVE_MAX = 6;
+  const objectivesContainer = document.getElementById('objectivesContainer');
+  const addObjectiveBtn = document.getElementById('addObjectiveBtn');
+  const objectiveCapHint = document.getElementById('objectiveCapHint');
+
+  function objectiveCount() { return objectivesContainer.querySelectorAll('.obj-input').length; }
+
+  function renumberObjectives() {
+    objectivesContainer.querySelectorAll('.numbered').forEach((row, i) => {
+      row.querySelector('.n').textContent = (i + 1) + '.';
+    });
+  }
+
+  addObjectiveBtn.addEventListener('click', () => {
+    if (objectiveCount() >= OBJECTIVE_MAX) return;
+    const row = document.createElement('div');
+    row.className = 'numbered';
+    row.innerHTML = '<span class="n"></span><input class="obj-input" type="text">';
+    objectivesContainer.appendChild(row);
+    renumberObjectives();
+    row.querySelector('input').focus();
+    if (objectiveCount() >= OBJECTIVE_MAX) {
+      addObjectiveBtn.disabled = true;
+      addObjectiveBtn.textContent = 'Max objectives reached';
+    }
+    objectiveCapHint.style.display = objectiveCount() >= 4 ? 'block' : 'none';
+  });
+
+  const form = document.getElementById('reqForm');
+  const btn = document.getElementById('submitBtn');
+  const deliveryFormatErr = document.getElementById('deliveryFormatErr');
+
+  // Direct POST to Power Automate, not a native form submit — no FormSubmit
+  // relay, no captcha redirect step. mode:'no-cors' + a body that isn't
+  // declared as application/json keeps this a CORS-simple request, so the
+  // browser never sends a preflight OPTIONS the flow's trigger would 401 on
+  // (same trick the Zoll simulator's telemetry beacon uses — see
+  // src/sync/telemetry.js in that repo). Trade-off: the response is opaque,
+  // so this can only confirm the browser sent it, not that the flow
+  // actually succeeded — treat a successful send as enough to show the
+  // thank-you page.
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    deliveryFormatErr.style.display = 'none';
+
+    if (!form.reportValidity()) return;
+
+    const deliveryFormats = Array.from(form.querySelectorAll('input[name="deliveryFormat_opt"]:checked')).map(i => i.value);
+    if (deliveryFormats.length === 0) {
+      deliveryFormatErr.style.display = 'block';
+      deliveryFormatErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    const fd = new FormData(form);
+    const get = (k) => (fd.get(k) || '').toString().trim();
+    const getChecked = (name) => Array.from(form.querySelectorAll(`input[name="${name}"]:checked`)).map(i => i.value);
+
+    const objectiveValues = Array.from(objectivesContainer.querySelectorAll('.obj-input')).map(i => i.value.trim());
+    const objectives = objectiveValues.filter(Boolean).map((o, i) => `${i + 1}. ${o}`).join('\n');
+    const outline = [get('outline1_raw'), get('outline2_raw'), get('outline3_raw'), get('outline4_raw'), get('outline5_raw')]
+      .filter(Boolean).map((o, i) => `${i + 1}. ${o}`).join('\n');
+
+    const tagsSelected = getChecked('tags_opt');
+    if (get('tagsOther')) tagsSelected.push(get('tagsOther'));
+    const serviceLineSelected = getChecked('serviceLine_opt');
+    if (get('serviceLineOther')) serviceLineSelected.push(get('serviceLineOther'));
+
+    const lengthConfirmedVal = form.lengthConfirmed_cb.checked ? 'Yes' : 'No';
+    const deliveryFormatVal = deliveryFormats.join('; ');
+    const tagsVal = tagsSelected.join('; ');
+    const serviceLineVal = serviceLineSelected.join('; ');
+
+    // Fill the hidden fields that actually get submitted with the joined/
+    // computed values (the raw checkboxes/inputs feeding them were renamed
+    // with _opt/_raw/_cb suffixes precisely so they don't also submit under
+    // these same field names and duplicate rows in the email).
+    document.getElementById('deliveryFormatField').value = deliveryFormatVal;
+    document.getElementById('lengthConfirmedField').value = lengthConfirmedVal;
+    document.getElementById('learningObjectivesField').value = objectives;
+    document.getElementById('contentOutlineField').value = outline;
+    document.getElementById('tagsField').value = tagsVal;
+    document.getElementById('serviceLineField').value = serviceLineVal;
+
+    // Field names match the SharePoint list schema 1:1 (see build guide,
+    // "SharePoint list schema" table) so the flow's Parse JSON schema and
+    // Create item mapping can reference these tokens directly by name.
+    const record = {
+      presenterName: get('presenterName'), credentials: get('credentials'), unit: get('unit'),
+      email: get('email'), dateSubmitted: get('dateSubmitted'), targetDeliveryDate: get('targetDeliveryDate'),
+      proposedTitle: get('proposedTitle'), focusArea: get('focusArea'), targetAudience: get('targetAudience'),
+      deliveryFormat: deliveryFormatVal, lengthConfirmed: lengthConfirmedVal, learningObjectives: objectives,
+      contentOutline: outline, evidenceSource: get('evidenceSource'), evidenceDate: get('evidenceDate'),
+      cernerWorkflow: get('cernerWorkflow'), tags: tagsVal, serviceLine: serviceLineVal,
+      fileLink: get('fileLink'), reviewDate: get('reviewDate'), shareBeyondUnit: get('shareBeyondUnit')
+    };
+
+    btn.disabled = true;
+    btn.textContent = 'Submitting…';
+
+    fetch(POWER_AUTOMATE_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(record) })
+      .catch(() => {}) // no-cors gives an opaque response either way — see comment above
+      .finally(() => {
+        window.location.href = 'https://scottbrickner.github.io/clinical-ladder/inservice-request/thank-you.html';
+      });
+  });
+</script>
+<script>
+// Prefill from the In-Service Topic Menu: ?topic=A5&title=...
+(function(){
+  try{
+    var p=new URLSearchParams(window.location.search);
+    var id=(p.get('topic')||'').slice(0,12), title=(p.get('title')||'').slice(0,200);
+    if(!id&&!title) return;
+    var t=document.getElementById('proposedTitle');
+    if(t&&!t.value) t.value=(id?id+' \u00b7 ':'')+title;
+    var b=document.getElementById('menuClaim');
+    if(b){document.getElementById('menuClaimTopic').textContent=(id?id+': ':'')+title;b.hidden=false;}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
