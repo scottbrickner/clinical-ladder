@@ -177,7 +177,7 @@
   </div>
 
   <div id="menuClaim" hidden style="background:var(--red-light);border-left:4px solid var(--red);padding:10px 14px;margin:0 0 16px;border-radius:4px;font-size:15px">
-    You're claiming <strong id="menuClaimTopic"></strong> from the <a href="../topic-menu/">In-Service Topic Menu</a>. The title is filled in below; NPD will send you the one-pager kit after you submit.
+    You're claiming <strong id="menuClaimTopic"></strong> from the <a href="../topic-menu/">In-Service Topic Menu</a>. The topic details are filled in below. Add your name and unit, review everything, and edit anything you'd teach differently. NPD sends you the one-pager kit after you submit.
   </div>
   <form id="reqForm" method="POST">
     <!-- Submits directly to a Power Automate HTTP-trigger flow (see
@@ -437,17 +437,45 @@
   });
 </script>
 <script>
-// Prefill from the In-Service Topic Menu: ?topic=A5&title=...
+// Prefill from the In-Service Topic Menu: ?topic=A5 (title in &title= is the fallback)
 (function(){
-  try{
-    var p=new URLSearchParams(window.location.search);
-    var id=(p.get('topic')||'').slice(0,12), title=(p.get('title')||'').slice(0,200);
-    if(!id&&!title) return;
-    var t=document.getElementById('proposedTitle');
-    if(t&&!t.value) t.value=(id?id+' \u00b7 ':'')+title;
-    var b=document.getElementById('menuClaim');
-    if(b){document.getElementById('menuClaimTopic').textContent=(id?id+': ':'')+title;b.hidden=false;}
-  }catch(e){}
+  var p, id, fallback;
+  try{ p=new URLSearchParams(window.location.search); }catch(e){ return; }
+  id=(p.get('topic')||'').slice(0,12); fallback=(p.get('title')||'').slice(0,200);
+  if(!id&&!fallback) return;
+  var form=document.getElementById('reqForm');
+  function setVal(el,v){ if(el&&v&&!el.value){ el.value=v; el.dispatchEvent(new Event('input',{bubbles:true})); } }
+  function byName(n){ return form.querySelector('[name="'+n+'"]'); }
+  function check(name,values){
+    (values||[]).forEach(function(v){
+      form.querySelectorAll('input[name="'+name+'"]').forEach(function(cb){ if(cb.value===v&&!cb.checked){ cb.checked=true; cb.dispatchEvent(new Event('change',{bubbles:true})); } });
+    });
+  }
+  function banner(label){ var b=document.getElementById('menuClaim'); if(b){ document.getElementById('menuClaimTopic').textContent=label; b.hidden=false; } }
+  function fill(t){
+    var title=t?t.title:fallback, f=(t&&t.form)||{};
+    setVal(document.getElementById('proposedTitle'),(id?id+' · ':'')+title);
+    banner((id?id+': ':'')+title);
+    if(!t) return;
+    setVal(document.getElementById('focusArea'),f.focusArea);
+    setVal(document.getElementById('targetAudience'),f.targetAudience);
+    var objs=document.querySelectorAll('#objectivesContainer .obj-input');
+    (f.objectives||[]).slice(0,objs.length).forEach(function(o,i){ setVal(objs[i],o); });
+    (f.outline||[]).slice(0,5).forEach(function(o,i){ setVal(byName('outline'+(i+1)+'_raw'),o); });
+    setVal(document.getElementById('evidenceSource'),(t.sources||[]).join('\n'));
+    setVal(document.getElementById('evidenceDate'),f.evidenceDate);
+    setVal(document.getElementById('cernerWorkflow'),f.cernerWorkflow);
+    check('tags_opt',f.tags);
+    check('serviceLine_opt',f.serviceLines);
+    check('deliveryFormat_opt',['Job aid / quick-reference']);
+    var len=document.getElementById('lengthConfirmed');
+    if(len&&!len.checked){ len.checked=true; len.dispatchEvent(new Event('change',{bubbles:true})); }
+  }
+  if(!id){ fill(null); return; }
+  fetch('../topic-menu/topics.json',{cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(j){ var t=(j.topics||[]).filter(function(x){ return x.id===id; })[0]; fill(t||null); })
+    .catch(function(){ fill(null); });
 })();
 </script>
 </body>

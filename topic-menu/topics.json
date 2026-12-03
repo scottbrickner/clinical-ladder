@@ -24,7 +24,35 @@
 "sources": [
 "Cao et al. Part 10: Special Circumstances of Resuscitation, 2025 AHA Guidelines. Circulation 2025. PMID 41122889"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Assess perfusion in an unresponsive LVAD patient without relying on a palpable pulse",
+"Initiate chest compressions when perfusion is impaired, per AHA 2025",
+"Perform controller, driveline and power checks in parallel and call the VAD team"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / resuscitation",
+"outline": [
+"Why there is no pulse: continuous-flow physiology",
+"Perfusion checks: skin, cap refill, Doppler MAP >50, ETCO2 >20",
+"Compress when perfusion is impaired (Class 1)",
+"Controller, driveline and power checks at the same time",
+"Escalation: VAD team and code team roles"
+],
+"tags": [
+"Hemodynamics",
+"Devices & Equipment",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A2",
@@ -46,7 +74,35 @@
 "sources": [
 "Møller JE et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. NEJM 2024. PMID 38587239"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the DanGer Shock trial design and mortality result",
+"Identify the complications that increased with microaxial flow pump support",
+"Describe bedside surveillance for limb ischemia, bleeding and hemolysis"
+],
+"targetAudience": "4 South and Float Pool ICU RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / cardiogenic shock",
+"outline": [
+"The question: microaxial pump vs standard care in STEMI shock",
+"Result: lower 180-day mortality",
+"Trade-off: more bleeding, limb ischemia, RRT",
+"What to watch at the bedside",
+"Keck policy governs"
+],
+"tags": [
+"Hemodynamics",
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A3",
@@ -67,7 +123,33 @@
 "sources": [
 "Sigala et al. Bicarbonate-based purge solution via Impella. Am J Health Syst Pharm 2024. PMID 37952169"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State when bicarbonate-based purge is used instead of heparin purge",
+"Monitor purge pressure and flow trends after a purge change",
+"Recognize rising purge pressure and escalate per protocol"
+],
+"targetAudience": "4 South and Float Pool ICU RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / Impella",
+"outline": [
+"Why purge solution matters",
+"Heparin vs bicarbonate purge: indications",
+"Trending purge pressure and flow",
+"Escalation thresholds and who changes the purge"
+],
+"tags": [
+"Devices & Equipment",
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A4",
@@ -89,7 +171,34 @@
 "sources": [
 "Premraj L et al. Oxygenation During Venoarterial ECMO. Crit Care Med 2024. PMID 38059745"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain differential hypoxia on peripheral VA-ECMO",
+"Identify correct right-sided SpO2 and arterial line placement",
+"Recognize right-hand desaturation and hyperoxia and escalate to the ECMO team"
+],
+"targetAudience": "4 South and Float Pool ICU RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / ECMO",
+"outline": [
+"Where ECMO blood goes and where native blood goes",
+"Why the right hand reflects the brain and heart",
+"Targets: right radial SpO2 94–98%, avoid hyperoxia",
+"Recognize and escalate"
+],
+"tags": [
+"Hemodynamics",
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A5",
@@ -110,7 +219,34 @@
 "sources": [
 "O'Brien B et al. The TIGHT K Randomized Clinical Trial. JAMA 2024. PMID 39215972"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the TIGHT-K trial design and result",
+"Interpret the limits of TIGHT-K for patients on 5 West and 4 South",
+"Apply the current Keck electrolyte protocol while monitoring for post-op AF"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Electrolytes / post-op atrial fibrillation",
+"outline": [
+"The ritual: K ≥4.5 after CABG",
+"TIGHT-K: 1,690 CABG patients, relaxed vs tight",
+"Result: AF 27.8% vs 26.2%, noninferior",
+"Limits: CABG only, no AF history",
+"What we do now: follow protocol; Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Hemodynamics"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A6",
@@ -132,7 +268,36 @@
 "Karkouti K et al. FARES-II. JAMA 2025. PMID 40156829",
 "Casselman et al. 2024 EACTS/EACTAIC/EBCP Patient Blood Management Guidelines. Eur J Cardiothorac Surg 2025. PMID 39385500"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the FARES-II trial comparing PCC with frozen plasma",
+"Compare PCC and plasma for volume, preparation time and monitoring",
+"Monitor for bleeding, volume overload and thrombosis after factor replacement"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Post-bypass bleeding / blood products",
+"outline": [
+"Coagulopathic bleeding after bypass",
+"FARES-II design and result",
+"PCC vs plasma at the bedside: volume, prep, speed",
+"Monitoring after either product",
+"Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety",
+"Hemodynamics"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU",
+"Perioperative / OR"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A7",
@@ -155,7 +320,35 @@
 "Shou BL et al. Early Reexploration for Bleeding. Ann Thorac Surg 2023. PMID 35952856",
 "Salenger R et al. ERAS Cardiac/SABM Consensus Statement. Ann Thorac Surg 2025. PMID 39222899"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Trend hourly chest tube output against ordered call parameters",
+"Differentiate surgical from coagulopathic bleeding patterns, including sudden stop",
+"Escalate post-op bleeding promptly using SBAR"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Post-op cardiac surgery bleeding",
+"outline": [
+"Why time to re-exploration matters",
+"Hourly chest tube trending and call parameters",
+"Surgical vs coagulopathic bleeding; a sudden stop can mean clot",
+"Labs and viscoelastic testing",
+"SBAR escalation and prep for re-exploration"
+],
+"tags": [
+"Hemodynamics",
+"Emergency / Rapid Response",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Hourly chest tube output documentation in iView"
+}
 },
 {
 "id": "A8",
@@ -178,7 +371,33 @@
 "Bendandi F et al. D-PACE score. EuroIntervention 2025. PMID 39570035",
 "Généreux P et al. EARLY TAVR. NEJM 2025. PMID 39466903"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify high-risk ECG findings after TAVR",
+"Compare the current ECG with baseline and the pre-procedure ECG",
+"Escalate new conduction changes before discharge"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Conduction disturbance after TAVR",
+"outline": [
+"Why TAVR causes conduction block",
+"High-risk findings: new LBBB, prior RBBB, PR lengthening",
+"The daily ECG comparison",
+"Escalate before discharge; pacing readiness"
+],
+"tags": [
+"Hemodynamics",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A9",
@@ -200,7 +419,34 @@
 "Mubarak et al. Complications of Epicardial Pacing Wire Removal: A Systematic Review. Cureus 2023. PMID 38033447",
 "Cote CL et al. Tamponade after pacing wire removal. J Card Surg 2020. PMID 32302035"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Time epicardial wire removal against anticoagulant dosing per protocol",
+"Monitor the patient after wire removal",
+"Recognize early tamponade after removal and escalate immediately"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Epicardial pacing wire removal",
+"outline": [
+"How often removal causes bleeding",
+"Timing removal with anticoagulants",
+"Post-removal monitoring",
+"Tamponade signs and escalation"
+],
+"tags": [
+"Patient Safety",
+"Devices & Equipment",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2023",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A10",
@@ -221,7 +467,33 @@
 "sources": [
 "Leiva EH et al. Delayed cardiac tamponade after cardiac surgery. Ann Card Anaesth 2018. PMID 29652277"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Contrast acute and delayed tamponade presentations",
+"Recognize subtle signs of delayed tamponade",
+"Escalate early and prepare for bedside echo"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Cardiac tamponade after cardiac surgery",
+"outline": [
+"Acute vs delayed tamponade",
+"Subtle signs: rising HR, falling UOP, quiet tubes",
+"Who is at risk: anticoagulation, wire removal",
+"Escalation and echo prep"
+],
+"tags": [
+"Hemodynamics",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2018",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A11",
@@ -243,7 +515,36 @@
 "Isselbacher EM et al. 2022 ACC/AHA Guideline for Aortic Disease. Circulation 2022. PMID 36322642",
 "Mazzolai L et al. 2024 ESC Guidelines, Peripheral Arterial and Aortic Diseases. Eur Heart J 2024. PMID 39210722"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State heart rate and blood pressure targets in acute aortic dissection",
+"Explain why the beta-blocker starts before the vasodilator",
+"Monitor for malperfusion and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Aortic dissection / hemodynamic control",
+"outline": [
+"Targets: HR 60–80, SBP <120 (myth: HR <60)",
+"Beta-blocker first, then vasodilator",
+"Pain control as hemodynamic control",
+"Malperfusion signs",
+"Titrate within CP 4-156"
+],
+"tags": [
+"Hemodynamics",
+"Medication Safety",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU",
+"Emergency"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A12",
@@ -265,7 +566,33 @@
 "Wiens et al. Post-sternotomy movement strategies: a scoping review. Eur J Cardiovasc Nurs 2024. PMID 38167748",
 "Katijjahbe MA et al. SMART Trial. J Physiother 2018. PMID 29602750"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Contrast restrictive sternal precautions with Keep Your Move in the Tube",
+"Coach patients on safe mobility after sternotomy",
+"Recognize sternal instability and escalate"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Post-sternotomy mobility",
+"outline": [
+"What restrictive precautions are based on",
+"Keep Your Move in the Tube: arms close, pain as the guide",
+"Coaching mobility within the surgeon's protocol",
+"Signs of sternal instability"
+],
+"tags": [
+"Patient Safety",
+"Professional Development"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "A13",
@@ -285,7 +612,33 @@
 "sources": [
 "Louca JO et al. Outcomes After DCD Cardiac Transplantation. JACC Heart Fail 2025. PMID 40293864"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain DCD heart procurement in plain language",
+"Recognize early primary graft dysfunction",
+"Escalate early and prepare for mechanical support"
+],
+"targetAudience": "4 South RNs, new grads through experienced staff",
+"focusArea": "Heart transplant / graft dysfunction",
+"outline": [
+"DCD vs brain-death donation",
+"NRP vs direct procurement",
+"Early graft dysfunction signs",
+"Escalation and MCS readiness"
+],
+"tags": [
+"Hemodynamics",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B1",
@@ -307,7 +660,34 @@
 "Gibbs KW et al. NIV for Preoxygenation during Emergency Intubation. NEJM 2024. PMID 38869091",
 "Prekker ME et al. Video vs Direct Laryngoscopy (DEVICE). NEJM 2023. PMID 37326325"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain why desaturation during intubation drives peri-intubation arrest",
+"Prepare an NIV preoxygenation setup and the pre-intubation checklist",
+"Monitor and call out SpO2 and attempt time during intubation"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Airway management / intubation",
+"outline": [
+"Peri-intubation arrest and the desaturation dip",
+"PREOXI: NIV vs face mask",
+"Setting up for intubation: checklist, roles, equipment",
+"Calling out SpO2 and time"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Communication & Teamwork",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B2",
@@ -327,7 +707,33 @@
 "sources": [
 "Casey JD et al. Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults. NEJM 2026. PMID 41369227"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the RSI trial comparing ketamine and etomidate",
+"Define cardiovascular collapse as measured in the trial",
+"Prepare for and monitor post-induction hypotension"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Airway management / induction",
+"outline": [
+"The question: ketamine vs etomidate",
+"Result: survival tied; more collapse with ketamine",
+"Post-induction hypotension: prepare and watch",
+"Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Hemodynamics"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B3",
@@ -348,7 +754,32 @@
 "Martin DS et al. UK-ROX. JAMA 2025. PMID 40501321",
 "Hodgson CL et al. LOGICAL: Conservative Oxygen after Cardiac Arrest. NEJM 2026. PMID 42267831"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Interpret the results of a large null trial (UK-ROX)",
+"Explain why more oxygen is not safer",
+"Titrate oxygen within the ordered SpO2 range and set alarm limits"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Oxygen therapy / mechanical ventilation",
+"outline": [
+"UK-ROX: conservative vs usual oxygen",
+"Reading a null result",
+"Why hyperoxia matters",
+"Bedside practice: ordered range, alarms, RT partnership",
+"Keck policy governs"
+],
+"tags": [
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "SpO2 target order and alarm limits"
+}
 },
 {
 "id": "B4",
@@ -369,7 +800,33 @@
 "Hernandez G et al. ANDROMEDA-SHOCK-2. JAMA 2025. PMID 41159835",
 "Prescott H et al. Surviving Sepsis Campaign Guidelines 2026. Crit Care Med 2026. PMID 41869847"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Perform standardized capillary refill measurement",
+"Interpret capillary refill over 3 seconds alongside MAP and lactate",
+"Document and escalate abnormal or worsening capillary refill"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sepsis / perfusion assessment",
+"outline": [
+"ANDROMEDA-SHOCK-2 and Surviving Sepsis 2026",
+"Standard technique: slide, fingertip, 10 seconds, timer",
+"Interpreting the trend",
+"Document and escalate"
+],
+"tags": [
+"Hemodynamics",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Capillary refill flowsheet documentation"
+}
 },
 {
 "id": "B5",
@@ -391,7 +848,34 @@
 "Wu et al. Vasopressors through peripheral IVs: meta-analysis. Cardiovasc Diagn Ther 2025. PMID 40948710",
 "Yerke JR et al. Peripheral norepinephrine: prospective study. Chest 2024. PMID 37611862"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State when peripheral vasopressors are acceptable under Keck policy",
+"Perform peripheral vasopressor site checks",
+"Respond to extravasation per protocol"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Vasopressor administration / extravasation",
+"outline": [
+"Surviving Sepsis 2026: start peripherally",
+"How often extravasation happens",
+"Site selection and hourly checks",
+"Extravasation response: stop, aspirate, antidote, notify"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety",
+"Hemodynamics"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Site check documentation"
+}
 },
 {
 "id": "B6",
@@ -411,7 +895,33 @@
 "sources": [
 "Prescott H et al. Surviving Sepsis Campaign Guidelines 2026. Crit Care Med 2026. PMID 41869847"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Name the Surviving Sepsis 2026 antibiotic timing tiers",
+"Prioritize the first antimicrobial dose",
+"Recognize progression from possible sepsis to shock and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sepsis / antimicrobial timing",
+"outline": [
+"What changed in Surviving Sepsis 2026",
+"Timing tiers: 1 hour vs 3 hours",
+"First dose: prioritize with pharmacy",
+"Reassess perfusion and escalate"
+],
+"tags": [
+"Medication Safety",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B7",
@@ -431,7 +941,32 @@
 "sources": [
 "Lewis K et al. Focused Update to the PADIS Guidelines. Crit Care Med 2025. PMID 39982143"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Define enhanced mobilization from the 2025 PADIS update",
+"Screen patients for mobility safety",
+"Integrate mobility with SAT/SBT and sleep in the ABCDEF bundle"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Early mobility / ABCDEF bundle",
+"outline": [
+"What PADIS 2025 changed",
+"Enhanced mobility: earlier, more often, protocolized",
+"Safety screen and intolerance signs",
+"Fitting mobility into the ABCDEF bundle"
+],
+"tags": [
+"Patient Safety",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "ABCDEF bundle documentation"
+}
 },
 {
 "id": "B8",
@@ -453,7 +988,32 @@
 "Hirsch KG et al. Part 11: Post-Cardiac Arrest Care, 2025 AHA Guidelines. Circulation 2025. PMID 41122894",
 "Nolan JP et al. ERC-ESICM Post-Resuscitation Care 2025. Intensive Care Med 2025. PMID 41123621"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State current post-arrest temperature targets and duration",
+"Manage temperature devices, core monitoring and shivering",
+"Recognize fever or rebound and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Post-cardiac arrest care",
+"outline": [
+"AHA 2025 and ERC 2025: from 33°C to fever prevention",
+"Device and core temperature monitoring",
+"Shivering assessment",
+"Rewarming, transport gaps and fever"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B9",
@@ -474,7 +1034,33 @@
 "Prabhakaran S et al. 2026 AHA/ASA Acute Ischemic Stroke Guideline. Stroke 2026. PMID 41582814",
 "Nam HS et al. OPTIMAL-BP. JAMA 2023. PMID 37668619"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State the post-thrombectomy blood pressure position from the 2026 guideline",
+"Recognize orders that conflict with it and clarify them",
+"Pair blood pressure checks with neuro checks and escalate deterioration"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Stroke / post-thrombectomy care",
+"outline": [
+"Why lower isn't better after thrombectomy",
+"OPTIMAL-BP and the 2026 guideline",
+"Titration within ordered parameters",
+"Neuro checks and escalation"
+],
+"tags": [
+"Hemodynamics",
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B10",
@@ -495,7 +1081,32 @@
 "Klompas M et al. Strategies to prevent VAP, VAE and NV-HAP: 2022 Update. Infect Control Hosp Epidemiol 2022. PMID 35589091",
 "Ehrenzeller S, Klompas M. Daily Toothbrushing and Hospital-Acquired Pneumonia. JAMA Intern Med 2024. PMID 38109100"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Name the VAP essential practices",
+"Perform mechanical toothbrushing on an intubated patient",
+"Explain why routine CHG oral care was dropped"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "VAP prevention / oral care",
+"outline": [
+"VAP essential practices",
+"Toothbrushing: the evidence",
+"How to brush an intubated patient",
+"Why not CHG (and the cardiac surgery exception)"
+],
+"tags": [
+"Infection Prevention",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": "Oral care documentation"
+}
 },
 {
 "id": "B11",
@@ -516,7 +1127,33 @@
 "Qadir N et al. ATS ARDS Guideline Update. Am J Respir Crit Care Med 2024. PMID 38032683",
 "Guérin C et al. PROSEVA. NEJM 2013. PMID 23688302"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State the indication and session length for prone positioning",
+"Carry out a safe prone turn: roles, airway, lines, pressure points",
+"Run emergency supine and the cardiac arrest plan"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "ARDS / prone positioning",
+"outline": [
+"Why proning works and who qualifies",
+"The turn: roles and checklist",
+"Pressure injury and line protection",
+"Emergencies: supine and CPR plan"
+],
+"tags": [
+"Patient Safety",
+"Communication & Teamwork",
+"Wound Care"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B12",
@@ -538,7 +1175,32 @@
 "Elmer J et al. Part 3: Ethics, 2025 AHA Guidelines. Circulation 2025. PMID 41122890",
 "Jabre P et al. Family presence during CPR. NEJM 2013. PMID 23484827"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State the 2025 AHA position on family presence during resuscitation",
+"Offer presence and prepare the family",
+"Act as or assign the family support person during a code"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Resuscitation / family-centered care",
+"outline": [
+"The 2025 AHA ethics position",
+"Offering presence",
+"Preparing the family for what they'll see",
+"The support person's role and debrief"
+],
+"tags": [
+"Communication & Teamwork",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B13",
@@ -558,7 +1220,32 @@
 "sources": [
 "Sathe AG et al. Benzodiazepine underdosing in ESETT. Epilepsia 2021. PMID 33567109"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Define status epilepticus by the 5-minute rule",
+"Perform the first-5-minute nursing checklist",
+"Prepare first- and second-line medications per order and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Neurologic emergency / seizures",
+"outline": [
+"The 5-minute definition",
+"First 5 minutes: time, airway, glucose, IV",
+"Why first doses run low",
+"Second line ready; escalate"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2021",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "B14",
@@ -579,7 +1266,33 @@
 "KDIGO Clinical Practice Guideline for Acute Kidney Injury, 2012 (rec 5.3.2.2)",
 "Pachisia AV et al. Protocolized Regional Citrate Anticoagulation. Indian J Crit Care Med 2024. PMID 39360210"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain how regional citrate anticoagulation works and why calcium is replaced",
+"Perform post-filter and systemic ionized calcium checks",
+"Recognize citrate accumulation and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "CRRT / anticoagulation",
+"outline": [
+"Citrate in the circuit, calcium back to the patient",
+"Ionized calcium checks: post-filter vs systemic",
+"Who is at risk: liver failure, rising lactate",
+"Recognize accumulation and escalate"
+],
+"tags": [
+"Devices & Equipment",
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C1",
@@ -601,7 +1314,33 @@
 "FDA Drug Trials Snapshots: Rapiblyk",
 "Whitehouse T et al. STRESS-L. JAMA 2023. PMID 37877587"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe landiolol's onset and offset compared with esmolol",
+"Titrate the infusion per label for normal and impaired cardiac function",
+"Recognize hypotension and bradycardia and respond"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Antiarrhythmic infusions",
+"outline": [
+"New drug: what it is and where it's used",
+"Label titration: two tracks",
+"Monitoring at each step",
+"Where it doesn't belong: septic shock"
+],
+"tags": [
+"Medication Safety",
+"Hemodynamics"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2023",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C2",
@@ -623,7 +1362,33 @@
 "FDA. Update on Safety of Andexxa: FDA Safety Communication, Dec 18, 2025",
 "Connolly SJ et al. ANNEXA-I. NEJM 2024. PMID 38749032"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State that andexanet alfa is no longer marketed in the US, and why",
+"Identify the patient on a factor Xa inhibitor with major bleeding",
+"Prepare and give the Keck reversal agent and monitor for thrombosis"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Anticoagulant reversal",
+"outline": [
+"What changed in December 2025",
+"Who needs reversal: last-dose time and weight",
+"Current Keck reversal protocol",
+"Post-reversal monitoring"
+],
+"tags": [
+"Medication Safety",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Reversal order set / PowerPlan"
+}
 },
 {
 "id": "C3",
@@ -645,7 +1410,34 @@
 "Ro M et al. Alteplase- and tenecteplase-related errors. Patient Safety (PA PSA) 2024",
 "TNKase (tenecteplase) US prescribing information"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Distinguish tenecteplase from alteplase by dose, administration and vial",
+"Recognize the stroke vs STEMI dose trap",
+"Apply the independent double check and post-lytic monitoring"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Thrombolytics / stroke",
+"outline": [
+"TNK approval for stroke (2025)",
+"Dosing: single bolus, 25 mg stroke max",
+"Error traps and the double check",
+"Post-lytic neuro and BP monitoring"
+],
+"tags": [
+"Medication Safety",
+"Emergency / Rapid Response",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C4",
@@ -667,7 +1459,32 @@
 "FDA. Updated recommendations for pulse oximeters across skin tones. Jan 6, 2025",
 "Saidy S et al. Pulse oximetry discrepancies and occult hypoxemia in ICU patients. J Intensive Care Med 2025. PMID 40665879"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain why SpO2 can overestimate arterial saturation, and in whom",
+"Recognize a mismatch between SpO2 and the clinical picture",
+"Escalate for an ABG with measured SaO2 when decisions depend on it"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Oxygenation monitoring / health equity",
+"outline": [
+"How pulse oximeters can miss hypoxemia",
+"FDA 2025 guidance",
+"Occult hypoxemia and outcomes",
+"Treat the patient, not the probe"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C5",
@@ -688,7 +1505,32 @@
 "ADA. Diabetes Care in the Hospital: Standards of Care 2026. Diabetes Care 2026. PMID 41358892",
 "Santamaria JD et al. CGM accuracy in critically ill patients. Crit Care Resusc 2025. PMID 41146739"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State the current regulatory status of CGM in hospitals",
+"Name CGM interferences and exclusions",
+"Confirm with point-of-care glucose before acting and report discrepancies"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Glucose monitoring / patient devices",
+"outline": [
+"Patients arriving with their own CGM",
+"Not FDA-cleared for hospital use",
+"Interferences: MRI, drugs, perfusion",
+"Verify with Nova StatStrip; follow the device policy"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Personal device documentation"
+}
 },
 {
 "id": "C6",
@@ -709,7 +1551,35 @@
 "sources": [
 "Rossetti SC et al. Real-time surveillance system for patient deterioration. Nat Med 2025. PMID 40175738"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe how CONCERN uses nursing surveillance patterns",
+"Appraise the trial design and effect size",
+"Connect nurse concern to timely escalation"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Clinical deterioration / AI",
+"outline": [
+"Nursing documentation as a signal",
+"CONCERN trial: design and result",
+"Critique: ICU transfers and limits",
+"Escalate your concern without waiting for a score",
+"Keck policy governs"
+],
+"tags": [
+"Documentation / Cerner Workflow",
+"Communication & Teamwork",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Acute Care"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Nursing surveillance documentation"
+}
 },
 {
 "id": "C7",
@@ -731,7 +1601,32 @@
 "Nickel B et al. Infusion Therapy Standards of Practice, 9th ed. J Infus Nurs 2024. PMID 38211609",
 "Anderssen LM et al. Ultrasound-guided vs landmark PIV: meta-analysis. J Vasc Access 2025. PMID 40574336"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify difficult IV access",
+"Describe ultrasound-guided PIV technique principles",
+"Escalate after the attempt limit and monitor ultrasound-placed PIVs"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Vascular access",
+"outline": [
+"Difficult access and failed attempts",
+"Ultrasound vs landmark: the evidence",
+"Technique basics: depth, catheter length",
+"Attempt limit, escalation, infiltration watch"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C9",
@@ -752,7 +1647,32 @@
 "Dulhunty JM et al. BLING III. JAMA 2024. PMID 38864155",
 "Abdul-Aziz MH et al. Prolonged vs intermittent beta-lactam infusions: meta-analysis. JAMA 2024. PMID 38864162"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize BLING III and why a negative trial still moved practice",
+"Describe the nursing workflow for extended and continuous beta-lactam infusions",
+"Recognize threats to uninterrupted delivery"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Antibiotic administration",
+"outline": [
+"BLING III design and results",
+"Extended vs intermittent infusion",
+"Lumens, compatibility and loading doses",
+"Don't pause the drip; Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Infection Prevention"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C10",
@@ -772,7 +1692,32 @@
 "sources": [
 "Gururangan K et al. Point-of-care EEG during acute stroke evaluation. J Stroke Cerebrovasc Dis 2025. PMID 39549970"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify patients who need rapid EEG",
+"Apply the headband and start recording",
+"Recognize seizure-burden alerts and escalate"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Neurologic monitoring",
+"outline": [
+"Nonconvulsive seizures in the ICU",
+"Who needs rapid EEG",
+"Applying the device",
+"Alerts and escalation"
+],
+"tags": [
+"Devices & Equipment",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C11",
@@ -792,7 +1737,33 @@
 "sources": [
 "Sowan A et al. Smart pump–EHR interoperability: systematic review. Intensive Crit Care Nurs 2026. PMID 42486746"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain what pump–EHR interoperability does and doesn't do",
+"Perform bedside verification of auto-programmed infusions",
+"Recognize and report workarounds"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Infusion safety / smart pumps",
+"outline": [
+"Order-to-pump programming",
+"What it doesn't check",
+"Bedside verification steps",
+"Workarounds and reporting"
+],
+"tags": [
+"Medication Safety",
+"Devices & Equipment",
+"Documentation / Cerner Workflow"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Pump–EHR auto-programming"
+}
 },
 {
 "id": "C12",
@@ -813,7 +1784,32 @@
 "sources": [
 "Wigginton JG et al. Part 9: Adult Advanced Life Support, 2025 AHA Guidelines. Circulation 2025. PMID 41122884"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Interpret the capnogram during CPR",
+"Coach compressors using ETCO2 trends",
+"State the limits of ETCO2 during resuscitation"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Resuscitation / capnography",
+"outline": [
+"AHA 2025 capnography recommendations",
+"Tube confirmation and CPR quality",
+"ETCO2 rise as a ROSC signal",
+"Limits: no cutoffs in non-intubated patients"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "C13",
@@ -834,7 +1830,33 @@
 "ISMP. Safe Practice Guidelines for Adult IV Push Medications, 2015",
 "KFF Health News. Nationwide IV fluid shortage. Nov 19, 2024"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"List ISMP IV push safe practices",
+"Recognize conversions that need pharmacy guidance",
+"Monitor for adverse effects of IV push"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "IV push / drug shortages",
+"outline": [
+"Shortages and piggyback-to-push conversions",
+"ISMP rules: no flush-syringe dilution, labeling",
+"When to call pharmacy",
+"Monitoring during and after the push"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Acute Care"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D1",
@@ -856,7 +1878,33 @@
 "SESAR trial: inhaled sedation vs propofol in ARDS. JAMA 2025. PMID 40098564",
 "Sedana Medical. FDA acceptance of NDA for review. Aug 19, 2026"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe how inhaled ICU sedation is delivered",
+"Contrast the SESAR and INSPiRE-ICU results",
+"Identify the monitoring and safety duties if the device arrives"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sedation / emerging therapy",
+"outline": [
+"What's coming: FDA decision April 2027",
+"How volatile sedation is delivered",
+"Mixed evidence: SESAR vs INSPiRE",
+"What nurses would monitor",
+"Not practice yet; Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D2",
@@ -876,7 +1924,31 @@
 "sources": [
 "ImmunoSep randomized clinical trial. JAMA 2026. PMID 41359996"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain sepsis endotypes in plain terms",
+"Summarize the ImmunoSep result and its limits",
+"Identify bedside observations that matter for endotype-guided therapy"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sepsis / precision medicine",
+"outline": [
+"Sepsis isn't one disease",
+"ImmunoSep design and result",
+"What to watch: anemia, bleeding",
+"Not practice yet; Keck policy governs"
+],
+"tags": [
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D3",
@@ -897,7 +1969,32 @@
 "sources": [
 "Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI 2025. PMID 41497288"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe what an ambient AI scribe does",
+"Name its known failure modes",
+"State the nurse's responsibility for anything signed"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Documentation / AI",
+"outline": [
+"Ambient scribes: record, transcribe, draft",
+"What the trials show",
+"Errors and omissions",
+"You sign it, you own it; Keck policy governs"
+],
+"tags": [
+"Documentation / Cerner Workflow",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "AI-drafted documentation"
+}
 },
 {
 "id": "D4",
@@ -920,7 +2017,33 @@
 "HYPE-2 randomized trial. Crit Care Med 2025. PMID 39576150",
 "HPI and postoperative complications: Bayesian meta-analysis. J Anesth 2026. PMID 41949621"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain what the Hypotension Prediction Index measures",
+"Summarize HYPE-2 and its limits",
+"Respond to an HPI alert with assessment and communication"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Hemodynamic monitoring / AI",
+"outline": [
+"Predicting hypotension from the art line",
+"HYPE-2 results",
+"Less hypotension isn't yet better outcomes",
+"Alert response: verify the line, assess, communicate"
+],
+"tags": [
+"Hemodynamics",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D5",
@@ -941,7 +2064,32 @@
 "sources": [
 "Slow-tempo music and delirium in ventilated older adults: RCT. JAMA Intern Med 2025. PMID 41082215"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the 2025 music-for-delirium trial",
+"Explain why a careful null trial outweighs small positive ones",
+"Position music as comfort within the delirium bundle"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Delirium / non-pharmacologic care",
+"outline": [
+"The trial and its silence-track control",
+"Result: no difference",
+"Reading small positive trials",
+"Music as comfort, bundle as core"
+],
+"tags": [
+"Patient Safety",
+"Professional Development"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D6",
@@ -962,7 +2110,32 @@
 "AMIKINHAL. NEJM 2023. PMID 37888914",
 "Prophylactic inhaled antibiotics: meta-analysis. Lung 2025. PMID 40617974"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe prophylactic inhaled antibiotics for VAP",
+"Explain the trade-off: less VAP, no survival benefit",
+"Identify nursing concerns with in-line nebulization"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "VAP prevention / emerging therapy",
+"outline": [
+"AMIKINHAL and meta-analyses",
+"Less VAP, same survival",
+"In-line nebulization safety",
+"Not practice yet; Keck policy governs"
+],
+"tags": [
+"Infection Prevention",
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D7",
@@ -982,7 +2155,32 @@
 "sources": [
 "A2B randomized clinical trial. JAMA 2025. PMID 40388916"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize the A2B trial result",
+"Recognize agitation and bradycardia with alpha-2 sedation",
+"Apply RASS-targeted monitoring whatever the sedative"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "ICU sedation",
+"outline": [
+"A2B: dex, clonidine or propofol",
+"Result: no faster extubation",
+"Bradycardia and agitation signals",
+"RASS-targeted monitoring; Keck policy governs"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "D8",
@@ -1002,7 +2200,32 @@
 "sources": [
 "VR for symptom management in adult ICU: meta-analysis. Int J Nurs Stud 2025. PMID 41046820"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe uses of VR in the ICU",
+"Interpret low-certainty evidence",
+"Identify patient-selection and safety screens"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Anxiety / emerging tech",
+"outline": [
+"VR uses in the ICU",
+"Evidence quality",
+"Selection and safety",
+"Not practice yet"
+],
+"tags": [
+"Devices & Equipment",
+"Professional Development"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "E1",
@@ -1025,7 +2248,33 @@
 "Postoperative ketoacidosis in cardiac surgery patients on SGLT2 inhibitors. J Cardiothorac Vasc Anesth 2026. PMID 41365754",
 "SGLT-2 inhibitor euglycemic DKA after cardiac surgery: case series. J Cardiothorac Surg 2026. PMID 42032725"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Recognize the euglycemic DKA pattern after cardiac surgery",
+"Check the home medication list for SGLT2 inhibitors and the last dose",
+"Report the acid–base picture with the medication history"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Euglycemic DKA / SGLT2 inhibitors",
+"outline": [
+"Why SGLT2 inhibitors cause ketoacidosis",
+"The pattern: gap acidosis, low bicarb, normal glucose",
+"Hold timing isn't a guarantee",
+"Recognize and communicate"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Home medication reconciliation"
+}
 },
 {
 "id": "E2",
@@ -1048,7 +2297,33 @@
 "Chatterjee S et al. 2026 AATS Expert Consensus: HIT in Cardiac Surgery. J Thorac Cardiovasc Surg 2026. PMID 42092507",
 "Ampatzidou F et al. Postoperative thrombocytopenia in cardiac surgery. J Clin Med 2025. PMID 41464670"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Distinguish the expected platelet fall after bypass from a second fall",
+"Identify hidden heparin sources and new thrombosis",
+"Communicate 4Ts data to the provider"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Heparin-induced thrombocytopenia",
+"outline": [
+"The normal post-bypass platelet curve",
+"The second drop: timing and meaning",
+"Hidden heparin and clot signs",
+"4Ts communication"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "HIT allergy/alert entry"
+}
 },
 {
 "id": "E3",
@@ -1071,7 +2346,34 @@
 "Amundson B et al. Timing of recognition for perioperative strokes after cardiac surgery. J Stroke Cerebrovasc Dis 2020. PMID 33007681",
 "Tong X et al. Thrombectomy for stroke after cardiac surgery. J Am Heart Assoc 2025. PMID 40314362"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain why early and delayed post-op strokes differ",
+"Perform focused neuro checks and document last known well",
+"Activate the stroke pathway promptly"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Stroke after cardiac surgery",
+"outline": [
+"Delayed strokes are common",
+"Last known well: why the clock matters",
+"Focused neuro checks",
+"Activate without waiting"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Documentation / Cerner Workflow",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Time-stamped neuro checks"
+}
 },
 {
 "id": "E4",
@@ -1093,7 +2395,32 @@
 "Qian ET et al. ACORN: Cefepime vs Piperacillin-Tazobactam. JAMA 2023. PMID 37837651",
 "Predisposing factors for cefepime neurotoxicity: meta-analysis. Br J Clin Pharmacol 2025. PMID 40523836"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Recognize cefepime neurotoxicity",
+"Correlate new neuro changes with renal function and antibiotic start",
+"Escalate to the provider and pharmacist with that timeline"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Drug neurotoxicity",
+"outline": [
+"ACORN and the label warning",
+"Who is at risk: kidney impairment",
+"The presentation: confusion, myoclonus, NCSE",
+"Timeline-based escalation"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "E5",
@@ -1113,7 +2440,32 @@
 "sources": [
 "Kim CS et al. Dexmedetomidine withdrawal after prolonged infusion. Clin Ther 2024. PMID 39379223"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify the dexmedetomidine withdrawal pattern",
+"Monitor patients after dex is stopped, especially after 72 hours or more",
+"Report the stop time and duration with new hypertension or agitation"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sedation / withdrawal",
+"outline": [
+"Dex runs longer than labeled",
+"Withdrawal signs within 24 hours",
+"Easy to misread as pain or delirium",
+"Communicate the timeline"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "E6",
@@ -1135,7 +2487,33 @@
 "NPIAP/EPUAP/PPPIA. International Guideline, 4th ed.: Device-Related Pressure Injuries. 2025",
 "Erbay Dallı Ö et al. Device-related pressure injury training for ICU nurses. Intensive Crit Care Nurs 2024. PMID 38215558"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify high-risk devices and sites, including mucosa",
+"Assess under and around every device each shift",
+"Document, offload and escalate device-related injuries"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Device-related pressure injury",
+"outline": [
+"One in five: how common it is",
+"High-risk devices and mucosal sites",
+"Shift checks and offloading",
+"Staging, documentation and WOC"
+],
+"tags": [
+"Wound Care",
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Device skin assessment"
+}
 },
 {
 "id": "E7",
@@ -1156,7 +2534,32 @@
 "Tongyoo S et al. Refeeding syndrome among critically ill patients. Nutr Clin Pract 2025. PMID 38864503",
 "ASPEN Consensus Recommendations for Refeeding Syndrome. Nutr Clin Pract 2020. PMID 32115791"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify refeeding risk at admission",
+"Monitor phosphate, potassium and magnesium after feeds start",
+"Communicate the risk and falling electrolytes"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Nutrition / refeeding syndrome",
+"outline": [
+"Who's at risk",
+"The first 72 hours of feeding",
+"Lab trends and symptoms",
+"Raise it at rounds"
+],
+"tags": [
+"Patient Safety",
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "E8",
@@ -1178,7 +2581,32 @@
 "Roberts RJ et al. Incidence of propofol-related infusion syndrome. Crit Care 2009. PMID 19874582",
 "Hemphill S et al. Propofol infusion syndrome: structured review. Br J Anaesth 2019. PMID 30857601"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Recognize the propofol infusion syndrome cluster",
+"Monitor propofol dose and duration against policy",
+"Escalate with the rate and hours infused"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Sedation / drug toxicity",
+"outline": [
+"What PRIS looks like",
+"Who's at risk: dose, duration, pressors",
+"Labs and ECG clues",
+"Escalate with the numbers"
+],
+"tags": [
+"Medication Safety",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2019",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "F1",
@@ -1199,7 +2627,32 @@
 "Arkilic LZ et al. Alarm Fatigue and Monitor Customization. Crit Care Nurse 2024. PMID 38555968",
 "AACN Practice Alert: Managing Alarms in Acute Care"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe why most monitor alarms are non-actionable",
+"Critique an alarm QI study whose results went the wrong way",
+"Customize alarm limits to the patient within unit policy"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Alarm management",
+"outline": [
+"Alarm fatigue: the numbers",
+"The study that \"failed\"",
+"Reading a QI paper critically",
+"Customize at handoff; never silence permanently"
+],
+"tags": [
+"Patient Safety",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": "Alarm parameter documentation"
+}
 },
 {
 "id": "F2",
@@ -1222,7 +2675,33 @@
 "Gayatri A et al. Nonpharmacological interventions on sleep in cardiac surgery: RCT. J Cardiothorac Vasc Anesth 2026. PMID 40947339",
 "Özkan et al. Earplugs and eye masks in cardiovascular ICU: 3-arm RCT. Nurs Crit Care 2026. PMID 41920084"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Summarize trial evidence on eye masks and earplugs after cardiac surgery",
+"Distinguish what the trials showed from what they didn't",
+"Offer and document sleep aids at bedtime"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Sleep promotion",
+"outline": [
+"Sleep after cardiac surgery",
+"Two recent trials",
+"Better sleep, fewer opioids, no delirium benefit",
+"Offer, reassess, document"
+],
+"tags": [
+"Patient Safety",
+"Pain Management"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Sleep aid documentation"
+}
 },
 {
 "id": "F3",
@@ -1243,7 +2722,33 @@
 "Vital CJ et al. Interruptions During IV Smart Pump Medication Administration in ICUs. J Patient Saf 2026. PMID 41140292",
 "Schroers G et al. Interruptions and medication administration errors: scoping review. J Adv Nurs 2026. PMID 40574499"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Name the most common and longest interruptions during pump programming",
+"Explain why no-interruption vests alone haven't worked",
+"Use a placeholder technique when interrupted"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Medication administration / interruptions",
+"outline": [
+"How often pump work gets interrupted",
+"Interruptions and errors",
+"What works and what doesn't",
+"Signal pump time; placeholder and re-verify"
+],
+"tags": [
+"Medication Safety",
+"Communication & Teamwork",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "F5",
@@ -1264,7 +2769,32 @@
 "sources": [
 "Yang et al. Prophylactic dressings for pressure injury prevention: network meta-analysis. Nurs Crit Care 2026. PMID 43021737"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"State the effect of silicone foam dressings on sacral pressure injury",
+"Explain what moderate-certainty evidence means",
+"Apply and maintain a sacral foam dressing without skipping turns"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Pressure injury prevention",
+"outline": [
+"The 2026 network meta-analysis",
+"Foam as an add-on, not a substitute",
+"Peel back, inspect, re-adhere",
+"Keck policy governs"
+],
+"tags": [
+"Wound Care",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "Skin assessment under dressings"
+}
 },
 {
 "id": "F6",
@@ -1284,7 +2814,33 @@
 "sources": [
 "Blatter et al. ABCDEF non-adherence as an indicator of missed care. Int J Nurs Stud 2026. PMID 42556021"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Define missed nursing care and how ABCDEF non-adherence measures it",
+"Interpret the missed-care rates and their limits",
+"Do an end-of-shift ABCDEF self-check and hand off anything missed"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Missed care / ABCDEF bundle",
+"outline": [
+"What missed care is",
+"The 2026 study",
+"Which elements get missed",
+"End-of-shift self-check"
+],
+"tags": [
+"Patient Safety",
+"Communication & Teamwork",
+"Documentation / Cerner Workflow"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": "ABCDEF bundle documentation"
+}
 },
 {
 "id": "F7",
@@ -1305,7 +2861,32 @@
 "Riley et al. Nurse-led CAUTI bundles: four-year study. Appl Nurs Res 2025. PMID 40921508",
 "Makar et al. Nurse-driven catheter removal in TBI. J Healthc Qual 2025. PMID 40279521"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe outcomes of nurse-led CAUTI bundles",
+"Identify valid and invalid indications for an indwelling catheter",
+"Apply removal criteria and post-removal steps each shift"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "CAUTI prevention",
+"outline": [
+"What nurse-led bundles achieve",
+"Why protocols go unused",
+"Indications: is strict I&O enough?",
+"Remove, then bladder-scan per protocol"
+],
+"tags": [
+"Infection Prevention",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "Catheter necessity documentation"
+}
 },
 {
 "id": "F8",
@@ -1327,7 +2908,34 @@
 "sources": [
 "Kirk et al. An OR to ICU Handoff That Is More Than a Handshake. Crit Care Nurs Q 2025. PMID 41021688"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe the elements of a structured OR-to-ICU handoff",
+"Recognize the gaps in handoff evidence",
+"Use the unit handoff tool with read-back at every fresh-heart arrival"
+],
+"targetAudience": "5 West and 4 South RNs, new grads through experienced staff",
+"focusArea": "Handoff communication",
+"outline": [
+"Why arrivals go wrong",
+"Equipment first, then one report",
+"Roles and position map",
+"Read-back: drips, pacing, bleeding plan"
+],
+"tags": [
+"Communication & Teamwork",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU",
+"Perioperative / OR"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "G1",
@@ -1350,7 +2958,33 @@
 "Lee DW et al. ASTCT Consensus Grading for CRS and Neurologic Toxicity. Biol Blood Marrow Transplant 2019. PMID 30592986",
 "FDA. FDA Eliminates REMS for Autologous CAR T Cell Immunotherapies. June 26, 2025"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Define CRS and ICANS using ASTCT grading",
+"Perform the ICE assessment",
+"Recognize grade changes that must be escalated"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Cellular therapy toxicities",
+"outline": [
+"Why more CAR-T patients reach the ICU",
+"CRS grading",
+"ICANS and the ICE score",
+"Escalation and seizure precautions"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Oncology"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": "ICE/CRS documentation"
+}
 },
 {
 "id": "G2",
@@ -1372,7 +3006,33 @@
 "Wei M et al. ICI myositis, myocarditis and myasthenia overlap. Front Immunol 2026. PMID 42591394",
 "Fan Y et al. ICI-related myocarditis. Oncologist 2025. PMID 40996334"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Name the immunotherapy myocarditis, myositis and myasthenia cluster and its timing",
+"Recognize bulbar weakness and new conduction changes",
+"Ask about recent immunotherapy and escalate early"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Immune checkpoint inhibitor toxicity",
+"outline": [
+"Checkpoint inhibitors are everywhere",
+"The Triple M pattern",
+"Bulbar, respiratory and conduction signs",
+"Ask the immunotherapy question; escalate"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Oncology"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "G3",
@@ -1394,7 +3054,34 @@
 "CDC HAN 00527: Medetomidine in the U.S. Illegal Fentanyl Supply. Apr 2, 2026",
 "Severe Fentanyl Withdrawal Associated With Medetomidine: Philadelphia. J Addict Med 2026. PMID 40747932"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Distinguish medetomidine withdrawal from routine opioid withdrawal",
+"Use heart rate to separate toxicity from withdrawal",
+"Monitor airway, aspiration and encephalopathy and escalate early"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Substance use / withdrawal",
+"outline": [
+"What's in the supply now",
+"Withdrawal pattern and timing",
+"Heart rate: toxicity vs withdrawal",
+"Monitoring and escalation; poison center"
+],
+"tags": [
+"Emergency / Rapid Response",
+"Medication Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Behavioral Health",
+"Emergency"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "G4",
@@ -1415,7 +3102,32 @@
 "CDC. Infection Control Guidance: Candida auris",
 "Lyman M et al. Worsening Spread of Candida auris in the US. Ann Intern Med 2023. PMID 36940442"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain why C. auris colonization means precautions for the whole stay",
+"Choose a disinfectant effective against C. auris",
+"Communicate colonization status at every handoff and transfer"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Infection prevention / C. auris",
+"outline": [
+"Why C. auris is different",
+"Colonization and flipping swabs",
+"The right wipe",
+"Handoff and transfer communication"
+],
+"tags": [
+"Infection Prevention",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2023",
+"cernerWorkflow": "Isolation flag"
+}
 },
 {
 "id": "G5",
@@ -1437,7 +3149,33 @@
 "CDC. Measles Cases and Outbreaks",
 "CDC. Infection Prevention and Control for Measles in Healthcare Settings"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Recognize the measles prodrome and rash",
+"Initiate airborne isolation immediately",
+"Notify Infection Prevention and manage the room after discharge"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Infection prevention / measles",
+"outline": [
+"Measles is back: 2026 numbers",
+"Recognize: the 3 Cs, Koplik spots, rash",
+"Isolate: AIIR and N95",
+"Notify, and leave the room empty"
+],
+"tags": [
+"Infection Prevention",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Emergency"
+],
+"evidenceDate": "",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "G8",
@@ -1458,7 +3196,32 @@
 "sources": [
 "Bruno RR et al. Clinical Frailty Scale for mortality prediction in older ICU patients. Ann Intensive Care 2023. PMID 37133796"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Score the Clinical Frailty Scale from the patient's baseline",
+"Interpret frailty in patients 65 and older",
+"Communicate the score and the family's account at rounds"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Older adults / goals of care",
+"outline": [
+"Frailty predicts outcomes, not age",
+"Scoring the CFS from the baseline",
+"Getting the history from family",
+"Bring it to rounds; the team decides"
+],
+"tags": [
+"Communication & Teamwork",
+"Documentation / Cerner Workflow"
+],
+"serviceLines": [
+"Critical Care",
+"ICU"
+],
+"evidenceDate": "2023",
+"cernerWorkflow": "Frailty score documentation"
+}
 },
 {
 "id": "H1",
@@ -1481,7 +3244,33 @@
 "Farkas J. Intra-aortic balloon pump. Internet Book of Critical Care, 2024",
 "Asber SR et al. Nursing Management of Acute Mechanical Circulatory Support Devices. Crit Care Nurse 2020. PMID 32006040"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Identify landmarks on an augmented arterial waveform",
+"Recognize the four IABP timing errors and their harm",
+"Escalate timing concerns per policy"
+],
+"targetAudience": "5 West and Float Pool ICU RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / IABP",
+"outline": [
+"How the balloon helps: inflation and deflation",
+"Reading a 1:2 tracing",
+"Four timing errors",
+"Trigger loss and escalation"
+],
+"tags": [
+"Hemodynamics",
+"Devices & Equipment"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H2",
@@ -1503,7 +3292,34 @@
 "Motia N et al. Complications of IABP treatment: systematic review. Nurs Crit Care 2024. PMID 39340277",
 "de Jong MM et al. Vascular complications following IABP. Perfusion 2018. PMID 28816093"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Explain correct IABP tip position and the signs of migration",
+"Perform a structured limb check of the insertion leg",
+"Recognize possible balloon rupture and respond per policy"
+],
+"targetAudience": "5 West RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / IABP",
+"outline": [
+"Tip position: too high, too low",
+"Hourly checks: left radial, urine, limb",
+"Blood in the tubing: rupture",
+"Transport safety"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2024",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H3",
@@ -1526,7 +3342,34 @@
 "Naidu SS et al. SCAI SHOCK Stage Classification Expert Consensus Update. J Soc Cardiovasc Angiogr Interv 2022. PMID 39130139",
 "Tehrani BN et al. Standardized Team-Based Care for Cardiogenic Shock. J Am Coll Cardiol 2019. PMID 30947919"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe SCAI shock stages in bedside terms",
+"Recognize stage D: initial support is failing",
+"Activate the shock team and report trend data"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Cardiogenic shock",
+"outline": [
+"SCAI stages A to E",
+"Stage D: what deterioration looks like",
+"Trends to report: lactate, urine, mentation",
+"Shock team activation"
+],
+"tags": [
+"Hemodynamics",
+"Emergency / Rapid Response",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2022",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H8",
@@ -1547,7 +3390,34 @@
 "sources": [
 "Naidu SS et al. SCAI SHOCK Stage Classification Expert Consensus Update. J Soc Cardiovasc Angiogr Interv 2022. PMID 39130139"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Assemble the pre-placement checklist",
+"Transport an IABP patient safely",
+"Give a structured MCS handoff to the 4 South nurse"
+],
+"targetAudience": "5 West RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / transfer",
+"outline": [
+"When the shock team says go",
+"Pre-placement checklist",
+"IABP transport",
+"Structured handoff to 4 South"
+],
+"tags": [
+"Communication & Teamwork",
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2022",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H4",
@@ -1570,7 +3440,34 @@
 "Møller JE et al. DanGer Shock. NEJM 2024. PMID 38587239",
 "Kanenawa K et al. Standardized Impella management pathway. J Intensive Care 2026. PMID 42723063"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Describe what Impella does and what its alarms mean, at a primer level",
+"Recognize hemolysis and limb ischemia",
+"Name what the paired nurse must not adjust, and whom to call"
+],
+"targetAudience": "Float Pool ICU and 5 West RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / Impella",
+"outline": [
+"What Impella does",
+"Why use is growing: DanGer Shock",
+"Hemolysis and limb checks",
+"Hands off the console; who to call"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H5",
@@ -1593,7 +3490,34 @@
 "Lorusso R et al. ELSO Interim Guidelines for VA ECMO in Adult Cardiac Patients. ASAIO J 2021. PMID 34339398",
 "Torre DE et al. Harlequin Syndrome in VA-ECMO and ECPELLA. Rev Cardiovasc Med 2025. PMID 40927093"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Trace a peripheral VA-ECMO circuit and identify segments never to access",
+"Recognize differential hypoxia",
+"Recognize chatter, bleeding and limb ischemia and know your emergency role"
+],
+"targetAudience": "Float Pool ICU and 5 West RNs, new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / ECMO",
+"outline": [
+"Circuit basics",
+"Never access the pre-pump side",
+"Right-hand SpO2 and Harlequin",
+"Chatter, bleeding, limb; emergency roles"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H6",
@@ -1616,7 +3540,34 @@
 "Tomovic M et al. Renal replacement therapy in patients under ECMO: narrative review. Crit Care 2026. PMID 42069650",
 "Selewski DT, Wille KM. CRRT in patients treated with ECMO. Semin Dial 2021. PMID 33765346"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Distinguish integrated from parallel CRRT on ECMO",
+"Explain why CRRT pressures look abnormal on an integrated circuit",
+"State the air-entrainment risk and the handshake before any change"
+],
+"targetAudience": "Float Pool ICU and 4 South RNs, new grads through experienced staff",
+"focusArea": "CRRT with ECMO",
+"outline": [
+"Two setups: integrated vs separate catheter",
+"Why pressures and alarms look different",
+"Air risk and who clamps",
+"Handshake with 4 South and perfusion"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety",
+"Communication & Teamwork"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H7",
@@ -1637,7 +3588,34 @@
 "sources": [
 "Cao et al. Part 10: Special Circumstances of Resuscitation, 2025 AHA Guidelines. Circulation 2025. PMID 41122889"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Measure MAP correctly in a continuous-flow LVAD patient",
+"Perform controller, driveline and power checks",
+"Apply the AHA 2025 approach to the unresponsive LVAD patient"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Mechanical circulatory support / LVAD",
+"outline": [
+"Doppler MAP and why there's no pulse",
+"Device checks: controller, driveline, power",
+"Driveline infection",
+"AHA 2025: compress if perfusion is impaired"
+],
+"tags": [
+"Devices & Equipment",
+"Hemodynamics",
+"Emergency / Rapid Response"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2025",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H9",
@@ -1657,7 +3635,33 @@
 "sources": [
 "Jia D et al. Vascular Complications of ECMO. Crit Care Med 2020. PMID 33105148"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Perform a standardized neurovascular check",
+"Identify a distal perfusion cannula and confirm it works",
+"Escalate early limb changes"
+],
+"targetAudience": "All ICU RNs (5 West, 4 South, Float Pool ICU), new grads through experienced staff",
+"focusArea": "Limb ischemia on MCS",
+"outline": [
+"Every femoral device threatens the leg",
+"The neurovascular check",
+"Distal perfusion cannulas",
+"Escalate early"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2020",
+"cernerWorkflow": ""
+}
 },
 {
 "id": "H10",
@@ -1679,7 +3683,33 @@
 "sources": [
 "Gallone G et al. Hemolysis during microaxial flow pump support. ASAIO J 2026. PMID 40326561"
 ],
-"claimed": null
+"claimed": null,
+"form": {
+"objectives": [
+"Recognize the clinical signs of hemolysis",
+"Know the hemolysis lab markers",
+"Escalate and anticipate the device check"
+],
+"targetAudience": "Float Pool ICU, 4 South and 5 West RNs, new grads through experienced staff",
+"focusArea": "Hemolysis on MCS",
+"outline": [
+"Why pumps hemolyze",
+"Urine color and falling Hgb",
+"Labs: LDH, plasma free Hgb",
+"Escalate"
+],
+"tags": [
+"Devices & Equipment",
+"Patient Safety"
+],
+"serviceLines": [
+"Critical Care",
+"ICU",
+"Cardiac Surgery / CTICU"
+],
+"evidenceDate": "2026",
+"cernerWorkflow": ""
+}
 }
 ]
 }
